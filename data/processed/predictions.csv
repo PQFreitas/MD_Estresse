@@ -1,0 +1,2401 @@
+participant_id,setup,block_id,block_type,window_idx,label,predicted_label,predicted_class,prob_high_cognitive_load
+1,Setup1,10,Neutral,0,0,0,Baixa carga cognitiva,0.4274534573630283
+1,Setup1,15,Neutral,0,0,0,Baixa carga cognitiva,0.4851365043924799
+1,Setup1,2,Math Test,0,1,1,Alta carga cognitiva,0.5477869880386207
+1,Setup1,2,Math Test,1,1,0,Baixa carga cognitiva,0.4641588228766794
+1,Setup1,2,Math Test,2,1,1,Alta carga cognitiva,0.541077408717086
+1,Setup1,2,Math Test,3,1,1,Alta carga cognitiva,0.5503024752694944
+1,Setup1,2,Math Test,4,1,1,Alta carga cognitiva,0.5280943297744279
+1,Setup1,2,Math Test,5,1,0,Baixa carga cognitiva,0.4739997953261798
+1,Setup1,2,Math Test,6,1,0,Baixa carga cognitiva,0.4911247702996373
+1,Setup1,2,Math Test,7,1,1,Alta carga cognitiva,0.5346123455534303
+1,Setup1,2,Math Test,8,1,1,Alta carga cognitiva,0.5752550931669678
+1,Setup1,2,Math Test,9,1,1,Alta carga cognitiva,0.5066831518882494
+1,Setup1,20,Neutral,0,0,0,Baixa carga cognitiva,0.46612676997507596
+1,Setup1,25,Neutral,0,0,1,Alta carga cognitiva,0.6463151051018632
+1,Setup1,4,Neutral,0,0,0,Baixa carga cognitiva,0.4990482809411444
+1,Setup1,5,Stroop Test,0,1,1,Alta carga cognitiva,0.6120276502374925
+1,Setup1,5,Stroop Test,1,1,1,Alta carga cognitiva,0.5771842880637074
+1,Setup1,5,Stroop Test,2,1,1,Alta carga cognitiva,0.5383078673925726
+1,Setup1,5,Stroop Test,3,1,0,Baixa carga cognitiva,0.4475295891307572
+1,Setup1,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.48145386047410954
+1,Setup1,5,Stroop Test,5,1,1,Alta carga cognitiva,0.518785223165216
+1,Setup1,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.49479585016497724
+1,Setup1,5,Stroop Test,7,1,1,Alta carga cognitiva,0.5810895450777509
+1,Setup1,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5410747223567375
+1,Setup1,5,Stroop Test,9,1,1,Alta carga cognitiva,0.5150135611737646
+1,Setup1,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5179104395703481
+1,Setup1,8,IQ Test,0,1,0,Baixa carga cognitiva,0.3805415844529005
+1,Setup1,8,IQ Test,1,1,1,Alta carga cognitiva,0.6241037749139839
+1,Setup1,8,IQ Test,2,1,1,Alta carga cognitiva,0.6575905777192659
+1,Setup1,8,IQ Test,3,1,0,Baixa carga cognitiva,0.4903477773386358
+1,Setup1,8,IQ Test,4,1,0,Baixa carga cognitiva,0.4077992883619321
+1,Setup1,8,IQ Test,5,1,0,Baixa carga cognitiva,0.4771054904584838
+1,Setup1,8,IQ Test,6,1,1,Alta carga cognitiva,0.5667690737757917
+1,Setup1,8,IQ Test,7,1,1,Alta carga cognitiva,0.5992854655607163
+1,Setup1,8,IQ Test,8,1,1,Alta carga cognitiva,0.6147735611371733
+1,Setup1,8,IQ Test,9,1,1,Alta carga cognitiva,0.5773984362542385
+1,Setup1,8,IQ Test,10,1,1,Alta carga cognitiva,0.5583260714351372
+1,Setup1,8,IQ Test,11,1,1,Alta carga cognitiva,0.5153479993042507
+1,Setup1,8,IQ Test,16,1,0,Baixa carga cognitiva,0.47995092862700506
+1,Setup1,8,IQ Test,17,1,1,Alta carga cognitiva,0.5006417893209869
+1,Setup1,8,IQ Test,18,1,1,Alta carga cognitiva,0.5415326045464417
+2,Setup1,1,Baseline,1,0,1,Alta carga cognitiva,0.5940595451342572
+2,Setup1,1,Baseline,2,0,1,Alta carga cognitiva,0.5880717491805159
+2,Setup1,2,Math Test,0,1,1,Alta carga cognitiva,0.5980830396554948
+2,Setup1,2,Math Test,1,1,1,Alta carga cognitiva,0.6785642036438096
+2,Setup1,2,Math Test,2,1,1,Alta carga cognitiva,0.6782206605505405
+2,Setup1,2,Math Test,3,1,1,Alta carga cognitiva,0.6861996180439677
+2,Setup1,2,Math Test,4,1,1,Alta carga cognitiva,0.6800603268468726
+2,Setup1,2,Math Test,5,1,1,Alta carga cognitiva,0.6578638489343339
+2,Setup1,2,Math Test,6,1,1,Alta carga cognitiva,0.6708025086620046
+2,Setup1,2,Math Test,7,1,1,Alta carga cognitiva,0.7008521139638265
+2,Setup1,2,Math Test,8,1,1,Alta carga cognitiva,0.7148207232976821
+2,Setup1,2,Math Test,9,1,1,Alta carga cognitiva,0.7186799320610142
+2,Setup1,20,Neutral,0,0,1,Alta carga cognitiva,0.6501778194208575
+2,Setup1,25,Neutral,0,0,1,Alta carga cognitiva,0.6281114669644495
+2,Setup1,30,Neutral,0,0,1,Alta carga cognitiva,0.7328944880045796
+2,Setup1,32,Neutral,0,0,1,Alta carga cognitiva,0.6824989814163924
+2,Setup1,34,Neutral,0,0,1,Alta carga cognitiva,0.7541318642313207
+2,Setup1,36,Neutral,0,0,1,Alta carga cognitiva,0.6776160701126658
+2,Setup1,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5981504005794194
+2,Setup1,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5814812003947781
+2,Setup1,8,IQ Test,0,1,1,Alta carga cognitiva,0.7001516574010439
+2,Setup1,8,IQ Test,1,1,1,Alta carga cognitiva,0.7177844656764043
+2,Setup1,8,IQ Test,2,1,1,Alta carga cognitiva,0.7204424141306424
+2,Setup1,8,IQ Test,3,1,1,Alta carga cognitiva,0.68595807922283
+2,Setup1,8,IQ Test,4,1,1,Alta carga cognitiva,0.6126943270889701
+2,Setup1,8,IQ Test,5,1,1,Alta carga cognitiva,0.6653808181744838
+2,Setup1,8,IQ Test,6,1,1,Alta carga cognitiva,0.6147996688871127
+2,Setup1,8,IQ Test,7,1,1,Alta carga cognitiva,0.697935860903863
+2,Setup1,8,IQ Test,8,1,1,Alta carga cognitiva,0.7354437785426318
+2,Setup1,8,IQ Test,9,1,1,Alta carga cognitiva,0.6897778283485932
+2,Setup1,8,IQ Test,10,1,1,Alta carga cognitiva,0.6842006959237235
+2,Setup1,8,IQ Test,11,1,1,Alta carga cognitiva,0.7065300341546192
+2,Setup1,8,IQ Test,12,1,1,Alta carga cognitiva,0.7012978610007575
+2,Setup1,8,IQ Test,13,1,1,Alta carga cognitiva,0.7027021660649847
+2,Setup1,8,IQ Test,14,1,1,Alta carga cognitiva,0.6915956205805284
+2,Setup1,8,IQ Test,15,1,1,Alta carga cognitiva,0.6947187759835443
+2,Setup1,8,IQ Test,16,1,1,Alta carga cognitiva,0.6706802710232266
+2,Setup1,8,IQ Test,17,1,1,Alta carga cognitiva,0.655934298650451
+2,Setup1,8,IQ Test,18,1,1,Alta carga cognitiva,0.7301434487877954
+3,Setup1,10,Neutral,0,0,0,Baixa carga cognitiva,0.3118584244782453
+3,Setup1,15,Neutral,0,0,0,Baixa carga cognitiva,0.3535849314170011
+3,Setup1,2,Math Test,0,1,1,Alta carga cognitiva,0.5483192862352818
+3,Setup1,2,Math Test,3,1,1,Alta carga cognitiva,0.6521706762223445
+3,Setup1,2,Math Test,4,1,1,Alta carga cognitiva,0.6509859708748552
+3,Setup1,2,Math Test,5,1,1,Alta carga cognitiva,0.685794996857466
+3,Setup1,2,Math Test,6,1,1,Alta carga cognitiva,0.6732259319499375
+3,Setup1,2,Math Test,7,1,1,Alta carga cognitiva,0.6334552815068105
+3,Setup1,2,Math Test,8,1,1,Alta carga cognitiva,0.6319805337539881
+3,Setup1,2,Math Test,9,1,1,Alta carga cognitiva,0.6482664026462231
+3,Setup1,20,Neutral,0,0,1,Alta carga cognitiva,0.5383186763756235
+3,Setup1,25,Neutral,0,0,1,Alta carga cognitiva,0.5614728355425213
+3,Setup1,30,Neutral,0,0,1,Alta carga cognitiva,0.5616274391810296
+3,Setup1,32,Neutral,0,0,1,Alta carga cognitiva,0.5500590313688599
+3,Setup1,34,Neutral,0,0,1,Alta carga cognitiva,0.607728334165005
+3,Setup1,36,Neutral,0,0,1,Alta carga cognitiva,0.6358203284371194
+3,Setup1,4,Neutral,0,0,1,Alta carga cognitiva,0.5521422575202548
+3,Setup1,5,Stroop Test,0,1,1,Alta carga cognitiva,0.6146428507528846
+3,Setup1,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6665264433848356
+3,Setup1,5,Stroop Test,2,1,1,Alta carga cognitiva,0.5579503899467779
+3,Setup1,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5147657122444578
+3,Setup1,5,Stroop Test,4,1,1,Alta carga cognitiva,0.6110080354838013
+3,Setup1,5,Stroop Test,5,1,1,Alta carga cognitiva,0.6036083224742491
+3,Setup1,5,Stroop Test,6,1,1,Alta carga cognitiva,0.6501085729454732
+3,Setup1,5,Stroop Test,7,1,1,Alta carga cognitiva,0.593605468250403
+3,Setup1,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5868127425892002
+3,Setup1,5,Stroop Test,9,1,1,Alta carga cognitiva,0.6452248635639077
+3,Setup1,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5185022251840973
+3,Setup1,7,Neutral,0,0,1,Alta carga cognitiva,0.5316481188466426
+3,Setup1,8,IQ Test,0,1,1,Alta carga cognitiva,0.621569579175709
+3,Setup1,8,IQ Test,1,1,1,Alta carga cognitiva,0.7102254447390282
+3,Setup1,8,IQ Test,2,1,1,Alta carga cognitiva,0.7167948483139636
+3,Setup1,8,IQ Test,3,1,1,Alta carga cognitiva,0.727454948362404
+3,Setup1,8,IQ Test,4,1,1,Alta carga cognitiva,0.7025795869579804
+3,Setup1,8,IQ Test,5,1,0,Baixa carga cognitiva,0.46975271818489145
+3,Setup1,8,IQ Test,6,1,0,Baixa carga cognitiva,0.4626476465947604
+3,Setup1,8,IQ Test,7,1,1,Alta carga cognitiva,0.7196201051266728
+3,Setup1,8,IQ Test,8,1,1,Alta carga cognitiva,0.6808291399816916
+3,Setup1,8,IQ Test,9,1,1,Alta carga cognitiva,0.6210730860227826
+3,Setup1,8,IQ Test,10,1,1,Alta carga cognitiva,0.6055916906198647
+3,Setup1,8,IQ Test,11,1,1,Alta carga cognitiva,0.6403688227262133
+3,Setup1,8,IQ Test,12,1,1,Alta carga cognitiva,0.5625476342057363
+3,Setup1,8,IQ Test,13,1,1,Alta carga cognitiva,0.5685242246122307
+3,Setup1,8,IQ Test,14,1,1,Alta carga cognitiva,0.6203093850151233
+3,Setup1,8,IQ Test,15,1,1,Alta carga cognitiva,0.611601071006849
+3,Setup1,8,IQ Test,16,1,1,Alta carga cognitiva,0.6622650644263711
+3,Setup1,8,IQ Test,17,1,1,Alta carga cognitiva,0.6639396736221953
+3,Setup1,8,IQ Test,18,1,1,Alta carga cognitiva,0.6221638286706249
+5,Setup1,10,Neutral,0,0,0,Baixa carga cognitiva,0.4307760419016235
+5,Setup1,15,Neutral,0,0,1,Alta carga cognitiva,0.6740090003346135
+5,Setup1,2,Math Test,0,1,1,Alta carga cognitiva,0.5919156413936238
+5,Setup1,2,Math Test,1,1,1,Alta carga cognitiva,0.7208132990665441
+5,Setup1,2,Math Test,2,1,1,Alta carga cognitiva,0.7736429804638433
+5,Setup1,2,Math Test,3,1,1,Alta carga cognitiva,0.7591957810017149
+5,Setup1,2,Math Test,4,1,1,Alta carga cognitiva,0.7133614912415347
+5,Setup1,2,Math Test,5,1,1,Alta carga cognitiva,0.7261419161757651
+5,Setup1,2,Math Test,6,1,1,Alta carga cognitiva,0.7500020782239774
+5,Setup1,2,Math Test,7,1,1,Alta carga cognitiva,0.5972172246249321
+5,Setup1,2,Math Test,8,1,1,Alta carga cognitiva,0.614740019877791
+5,Setup1,2,Math Test,9,1,1,Alta carga cognitiva,0.7349573985135993
+5,Setup1,20,Neutral,0,0,1,Alta carga cognitiva,0.683653912972552
+5,Setup1,25,Neutral,0,0,1,Alta carga cognitiva,0.5141994685127576
+5,Setup1,4,Neutral,0,0,0,Baixa carga cognitiva,0.44193878712656876
+5,Setup1,5,Stroop Test,0,1,1,Alta carga cognitiva,0.7202572045895782
+5,Setup1,5,Stroop Test,1,1,1,Alta carga cognitiva,0.7571820807250709
+5,Setup1,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6879219446990411
+5,Setup1,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5445013861333354
+5,Setup1,5,Stroop Test,4,1,1,Alta carga cognitiva,0.6824853505449138
+5,Setup1,5,Stroop Test,5,1,1,Alta carga cognitiva,0.6323809354803631
+5,Setup1,5,Stroop Test,6,1,1,Alta carga cognitiva,0.6265964964039688
+5,Setup1,5,Stroop Test,7,1,1,Alta carga cognitiva,0.6929113229552771
+5,Setup1,5,Stroop Test,8,1,1,Alta carga cognitiva,0.7094787980477486
+5,Setup1,5,Stroop Test,9,1,1,Alta carga cognitiva,0.7538536032610779
+5,Setup1,5,Stroop Test,10,1,1,Alta carga cognitiva,0.7468125009483767
+5,Setup1,8,IQ Test,0,1,1,Alta carga cognitiva,0.6762718466339048
+5,Setup1,8,IQ Test,1,1,1,Alta carga cognitiva,0.6975670867759212
+5,Setup1,8,IQ Test,2,1,1,Alta carga cognitiva,0.711594914824665
+5,Setup1,8,IQ Test,3,1,1,Alta carga cognitiva,0.7501142743048085
+5,Setup1,8,IQ Test,4,1,1,Alta carga cognitiva,0.7512906178324218
+5,Setup1,8,IQ Test,5,1,1,Alta carga cognitiva,0.7582950038828964
+5,Setup1,8,IQ Test,6,1,1,Alta carga cognitiva,0.7236049834459286
+5,Setup1,8,IQ Test,7,1,1,Alta carga cognitiva,0.7029389467771204
+5,Setup1,8,IQ Test,8,1,1,Alta carga cognitiva,0.6781957464714254
+5,Setup1,8,IQ Test,9,1,1,Alta carga cognitiva,0.6632568686770788
+5,Setup1,8,IQ Test,10,1,1,Alta carga cognitiva,0.6381635474668125
+5,Setup1,8,IQ Test,11,1,1,Alta carga cognitiva,0.5703169478518423
+5,Setup1,8,IQ Test,12,1,1,Alta carga cognitiva,0.6132955199280767
+5,Setup1,8,IQ Test,13,1,1,Alta carga cognitiva,0.6241074235652229
+5,Setup1,8,IQ Test,14,1,1,Alta carga cognitiva,0.6918052117506753
+5,Setup1,8,IQ Test,15,1,1,Alta carga cognitiva,0.7345067420085538
+5,Setup1,8,IQ Test,16,1,1,Alta carga cognitiva,0.6517692356030508
+5,Setup1,8,IQ Test,17,1,1,Alta carga cognitiva,0.6697017625597463
+5,Setup1,8,IQ Test,18,1,1,Alta carga cognitiva,0.7223312321492229
+6,Setup1,1,Baseline,0,0,1,Alta carga cognitiva,0.6206567709198443
+6,Setup1,1,Baseline,1,0,1,Alta carga cognitiva,0.6440082534552602
+6,Setup1,1,Baseline,2,0,1,Alta carga cognitiva,0.5939104279395928
+6,Setup1,10,Neutral,0,0,1,Alta carga cognitiva,0.5333434324357181
+6,Setup1,15,Neutral,0,0,0,Baixa carga cognitiva,0.3955104478640361
+6,Setup1,2,Math Test,0,1,1,Alta carga cognitiva,0.517237816513247
+6,Setup1,2,Math Test,1,1,1,Alta carga cognitiva,0.6060929641642536
+6,Setup1,2,Math Test,2,1,1,Alta carga cognitiva,0.6255111455479754
+6,Setup1,2,Math Test,3,1,1,Alta carga cognitiva,0.5865118444311082
+6,Setup1,2,Math Test,4,1,1,Alta carga cognitiva,0.5640734067167587
+6,Setup1,2,Math Test,5,1,1,Alta carga cognitiva,0.6191258950412992
+6,Setup1,2,Math Test,6,1,1,Alta carga cognitiva,0.6573459901171065
+6,Setup1,2,Math Test,7,1,1,Alta carga cognitiva,0.6901422884349019
+6,Setup1,2,Math Test,8,1,1,Alta carga cognitiva,0.6958032642650994
+6,Setup1,2,Math Test,9,1,1,Alta carga cognitiva,0.6355588773013974
+6,Setup1,20,Neutral,0,0,1,Alta carga cognitiva,0.5449129790521996
+6,Setup1,25,Neutral,0,0,1,Alta carga cognitiva,0.5029577685015962
+6,Setup1,4,Neutral,0,0,1,Alta carga cognitiva,0.5401351185382455
+6,Setup1,5,Stroop Test,0,1,1,Alta carga cognitiva,0.6756919183297301
+6,Setup1,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6726322443985971
+6,Setup1,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6487084947726092
+6,Setup1,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6209926817576016
+6,Setup1,5,Stroop Test,4,1,1,Alta carga cognitiva,0.6206545701130619
+6,Setup1,5,Stroop Test,5,1,1,Alta carga cognitiva,0.6453711222249459
+6,Setup1,5,Stroop Test,6,1,1,Alta carga cognitiva,0.6111197210230099
+6,Setup1,5,Stroop Test,7,1,1,Alta carga cognitiva,0.6039568669237233
+6,Setup1,5,Stroop Test,8,1,1,Alta carga cognitiva,0.6629004982524092
+6,Setup1,5,Stroop Test,9,1,1,Alta carga cognitiva,0.6694184113891835
+6,Setup1,5,Stroop Test,10,1,1,Alta carga cognitiva,0.6123549799500145
+6,Setup1,7,Neutral,0,0,1,Alta carga cognitiva,0.6470249233857746
+6,Setup1,8,IQ Test,0,1,1,Alta carga cognitiva,0.5266248399437895
+6,Setup1,8,IQ Test,1,1,1,Alta carga cognitiva,0.5235770897477617
+6,Setup1,8,IQ Test,2,1,1,Alta carga cognitiva,0.5990613683767193
+6,Setup1,8,IQ Test,3,1,1,Alta carga cognitiva,0.6343952004659689
+6,Setup1,8,IQ Test,4,1,1,Alta carga cognitiva,0.7090312497907221
+6,Setup1,8,IQ Test,5,1,1,Alta carga cognitiva,0.7021881789598613
+6,Setup1,8,IQ Test,6,1,1,Alta carga cognitiva,0.6868266510227107
+6,Setup1,8,IQ Test,7,1,1,Alta carga cognitiva,0.6871550279593156
+6,Setup1,8,IQ Test,8,1,1,Alta carga cognitiva,0.630220125624534
+6,Setup1,8,IQ Test,9,1,1,Alta carga cognitiva,0.6283417852591263
+6,Setup1,8,IQ Test,10,1,1,Alta carga cognitiva,0.6729167754750388
+6,Setup1,8,IQ Test,11,1,1,Alta carga cognitiva,0.6807702188319725
+6,Setup1,8,IQ Test,12,1,1,Alta carga cognitiva,0.6398313933398853
+6,Setup1,8,IQ Test,13,1,1,Alta carga cognitiva,0.6387517544293363
+6,Setup1,8,IQ Test,14,1,1,Alta carga cognitiva,0.6267662668780184
+6,Setup1,8,IQ Test,15,1,1,Alta carga cognitiva,0.6325451499893904
+6,Setup1,8,IQ Test,16,1,1,Alta carga cognitiva,0.6377611243559363
+6,Setup1,8,IQ Test,17,1,1,Alta carga cognitiva,0.6230851534829436
+6,Setup1,8,IQ Test,18,1,1,Alta carga cognitiva,0.5942505209705022
+7,Setup1,1,Baseline,1,0,0,Baixa carga cognitiva,0.3967574483176874
+7,Setup1,1,Baseline,2,0,0,Baixa carga cognitiva,0.38198419090122027
+7,Setup1,10,Neutral,0,0,1,Alta carga cognitiva,0.5183531072397689
+7,Setup1,15,Neutral,0,0,1,Alta carga cognitiva,0.7634691552766243
+7,Setup1,2,Math Test,0,1,0,Baixa carga cognitiva,0.40655780967880917
+7,Setup1,2,Math Test,1,1,1,Alta carga cognitiva,0.725900897250069
+7,Setup1,2,Math Test,2,1,1,Alta carga cognitiva,0.7932006188827969
+7,Setup1,2,Math Test,4,1,0,Baixa carga cognitiva,0.32426158451159837
+7,Setup1,2,Math Test,5,1,1,Alta carga cognitiva,0.7146725700854637
+7,Setup1,2,Math Test,6,1,1,Alta carga cognitiva,0.7661233143876569
+7,Setup1,2,Math Test,7,1,1,Alta carga cognitiva,0.7483343999289914
+7,Setup1,2,Math Test,8,1,1,Alta carga cognitiva,0.7415945971067618
+7,Setup1,2,Math Test,9,1,1,Alta carga cognitiva,0.7404634341528659
+7,Setup1,20,Neutral,0,0,1,Alta carga cognitiva,0.7138519297383812
+7,Setup1,25,Neutral,0,0,1,Alta carga cognitiva,0.5603092010720432
+7,Setup1,4,Neutral,0,0,0,Baixa carga cognitiva,0.3897681410015004
+7,Setup1,5,Stroop Test,0,1,1,Alta carga cognitiva,0.6046867593869706
+7,Setup1,5,Stroop Test,1,1,1,Alta carga cognitiva,0.5923818143812386
+7,Setup1,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6849239358880435
+7,Setup1,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6686908423095769
+7,Setup1,5,Stroop Test,4,1,1,Alta carga cognitiva,0.6698507151207741
+7,Setup1,5,Stroop Test,5,1,1,Alta carga cognitiva,0.6869874974036014
+7,Setup1,5,Stroop Test,6,1,1,Alta carga cognitiva,0.6576967121602741
+7,Setup1,5,Stroop Test,7,1,1,Alta carga cognitiva,0.6840496984680666
+7,Setup1,5,Stroop Test,8,1,1,Alta carga cognitiva,0.6858676883311311
+7,Setup1,5,Stroop Test,9,1,1,Alta carga cognitiva,0.6692144432109548
+7,Setup1,5,Stroop Test,10,1,1,Alta carga cognitiva,0.6209826207416962
+7,Setup1,7,Neutral,0,0,0,Baixa carga cognitiva,0.43911549175039477
+7,Setup1,8,IQ Test,0,1,1,Alta carga cognitiva,0.5596408968081925
+7,Setup1,8,IQ Test,1,1,1,Alta carga cognitiva,0.728758569966169
+7,Setup1,8,IQ Test,2,1,1,Alta carga cognitiva,0.6297914756505338
+7,Setup1,8,IQ Test,3,1,1,Alta carga cognitiva,0.615616529523664
+7,Setup1,8,IQ Test,4,1,1,Alta carga cognitiva,0.7424706615667231
+7,Setup1,8,IQ Test,5,1,1,Alta carga cognitiva,0.8009130629688228
+7,Setup1,8,IQ Test,6,1,1,Alta carga cognitiva,0.7194718148578069
+7,Setup1,8,IQ Test,7,1,1,Alta carga cognitiva,0.5732457835693334
+7,Setup1,8,IQ Test,8,1,1,Alta carga cognitiva,0.5703050648083148
+7,Setup1,8,IQ Test,9,1,1,Alta carga cognitiva,0.6371713862566079
+7,Setup1,8,IQ Test,10,1,1,Alta carga cognitiva,0.7429755149672019
+7,Setup1,8,IQ Test,11,1,1,Alta carga cognitiva,0.7978642393484928
+7,Setup1,8,IQ Test,12,1,1,Alta carga cognitiva,0.6913085669840285
+7,Setup1,8,IQ Test,13,1,1,Alta carga cognitiva,0.5771229089692327
+7,Setup1,8,IQ Test,14,1,0,Baixa carga cognitiva,0.4622540271230929
+7,Setup1,8,IQ Test,15,1,1,Alta carga cognitiva,0.5153269746211633
+7,Setup1,8,IQ Test,16,1,1,Alta carga cognitiva,0.5145908933647056
+7,Setup1,8,IQ Test,17,1,1,Alta carga cognitiva,0.7024966104851894
+7,Setup1,8,IQ Test,18,1,1,Alta carga cognitiva,0.7267463820975729
+8,Setup1,1,Baseline,2,0,1,Alta carga cognitiva,0.589027462909457
+8,Setup1,10,Neutral,0,0,0,Baixa carga cognitiva,0.4445695460580913
+8,Setup1,15,Neutral,0,0,1,Alta carga cognitiva,0.5541563767252924
+8,Setup1,2,Math Test,0,1,1,Alta carga cognitiva,0.532649429100921
+8,Setup1,2,Math Test,1,1,1,Alta carga cognitiva,0.7275598499099984
+8,Setup1,2,Math Test,2,1,1,Alta carga cognitiva,0.7280966128027985
+8,Setup1,2,Math Test,3,1,1,Alta carga cognitiva,0.7434586327740667
+8,Setup1,2,Math Test,4,1,1,Alta carga cognitiva,0.7698201075652576
+8,Setup1,2,Math Test,5,1,1,Alta carga cognitiva,0.7223027499985474
+8,Setup1,2,Math Test,6,1,1,Alta carga cognitiva,0.703291147802965
+8,Setup1,2,Math Test,7,1,1,Alta carga cognitiva,0.6614573665698243
+8,Setup1,2,Math Test,8,1,1,Alta carga cognitiva,0.65792238404713
+8,Setup1,2,Math Test,9,1,1,Alta carga cognitiva,0.6994319614725033
+8,Setup1,20,Neutral,0,0,1,Alta carga cognitiva,0.5575474601079898
+8,Setup1,25,Neutral,0,0,1,Alta carga cognitiva,0.639992832570562
+8,Setup1,30,Neutral,0,0,1,Alta carga cognitiva,0.607577518706061
+8,Setup1,32,Neutral,0,0,1,Alta carga cognitiva,0.7071662482293546
+8,Setup1,34,Neutral,0,0,1,Alta carga cognitiva,0.5785653890122101
+8,Setup1,4,Neutral,0,0,1,Alta carga cognitiva,0.6607046394958432
+8,Setup1,5,Stroop Test,0,1,1,Alta carga cognitiva,0.6969371547945099
+8,Setup1,5,Stroop Test,1,1,1,Alta carga cognitiva,0.7027975804681377
+8,Setup1,5,Stroop Test,2,1,1,Alta carga cognitiva,0.625091941502554
+8,Setup1,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6092744174426554
+8,Setup1,5,Stroop Test,4,1,1,Alta carga cognitiva,0.6838144691179372
+8,Setup1,5,Stroop Test,5,1,1,Alta carga cognitiva,0.7173308344343069
+8,Setup1,5,Stroop Test,6,1,1,Alta carga cognitiva,0.6517565509907242
+8,Setup1,5,Stroop Test,7,1,1,Alta carga cognitiva,0.6358821318273725
+8,Setup1,5,Stroop Test,8,1,1,Alta carga cognitiva,0.6695116445764397
+8,Setup1,5,Stroop Test,9,1,1,Alta carga cognitiva,0.6507552397879912
+8,Setup1,5,Stroop Test,10,1,1,Alta carga cognitiva,0.6481924543584933
+8,Setup1,7,Neutral,0,0,1,Alta carga cognitiva,0.6142770244996518
+8,Setup1,8,IQ Test,0,1,1,Alta carga cognitiva,0.5568712713536431
+8,Setup1,8,IQ Test,1,1,1,Alta carga cognitiva,0.708082739030053
+8,Setup1,8,IQ Test,2,1,1,Alta carga cognitiva,0.6518401606170361
+8,Setup1,8,IQ Test,3,1,1,Alta carga cognitiva,0.6644471314085638
+8,Setup1,8,IQ Test,4,1,1,Alta carga cognitiva,0.7393178638688567
+8,Setup1,8,IQ Test,5,1,1,Alta carga cognitiva,0.735776094454296
+8,Setup1,8,IQ Test,6,1,1,Alta carga cognitiva,0.6686609008893041
+8,Setup1,8,IQ Test,7,1,1,Alta carga cognitiva,0.6574071360314686
+8,Setup1,8,IQ Test,8,1,1,Alta carga cognitiva,0.607857165954705
+8,Setup1,8,IQ Test,9,1,1,Alta carga cognitiva,0.6822959240308809
+8,Setup1,8,IQ Test,10,1,1,Alta carga cognitiva,0.7351508965183532
+8,Setup1,8,IQ Test,11,1,1,Alta carga cognitiva,0.542738584786776
+8,Setup1,8,IQ Test,12,1,0,Baixa carga cognitiva,0.47863055961298934
+8,Setup1,8,IQ Test,13,1,1,Alta carga cognitiva,0.5701352987325391
+8,Setup1,8,IQ Test,14,1,1,Alta carga cognitiva,0.6769439645129038
+8,Setup1,8,IQ Test,15,1,1,Alta carga cognitiva,0.5899094543341543
+8,Setup1,8,IQ Test,16,1,1,Alta carga cognitiva,0.6080939823988489
+8,Setup1,8,IQ Test,18,1,0,Baixa carga cognitiva,0.4480111520502842
+9,Setup1,10,Neutral,0,0,0,Baixa carga cognitiva,0.17652008068434116
+9,Setup1,15,Neutral,0,0,0,Baixa carga cognitiva,0.2507395518633974
+9,Setup1,2,Math Test,0,1,1,Alta carga cognitiva,0.5031654098350478
+9,Setup1,2,Math Test,6,1,0,Baixa carga cognitiva,0.35178058866891915
+9,Setup1,2,Math Test,7,1,0,Baixa carga cognitiva,0.46769280491478926
+9,Setup1,2,Math Test,8,1,0,Baixa carga cognitiva,0.3385508606615094
+9,Setup1,2,Math Test,9,1,0,Baixa carga cognitiva,0.1959369802960921
+9,Setup1,20,Neutral,0,0,1,Alta carga cognitiva,0.5356331451585086
+9,Setup1,25,Neutral,0,0,0,Baixa carga cognitiva,0.39679832417354133
+9,Setup1,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.372264492489025
+9,Setup1,5,Stroop Test,1,1,0,Baixa carga cognitiva,0.4434785972690511
+9,Setup1,5,Stroop Test,2,1,0,Baixa carga cognitiva,0.4298661594039133
+9,Setup1,5,Stroop Test,3,1,0,Baixa carga cognitiva,0.32422628948633714
+9,Setup1,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.34695698445602097
+9,Setup1,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.3653407399120273
+9,Setup1,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.3762891143464054
+9,Setup1,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.3930415047795249
+9,Setup1,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.37879957497004035
+9,Setup1,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.4243871535742426
+9,Setup1,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.373842225639204
+9,Setup1,7,Neutral,0,0,0,Baixa carga cognitiva,0.14705055943847803
+9,Setup1,8,IQ Test,0,1,0,Baixa carga cognitiva,0.40542750510185166
+9,Setup1,8,IQ Test,1,1,1,Alta carga cognitiva,0.532870163997428
+9,Setup1,8,IQ Test,2,1,1,Alta carga cognitiva,0.567386264636891
+9,Setup1,8,IQ Test,3,1,1,Alta carga cognitiva,0.5293211259842597
+9,Setup1,8,IQ Test,4,1,0,Baixa carga cognitiva,0.42526957411389743
+9,Setup1,8,IQ Test,5,1,0,Baixa carga cognitiva,0.31987616229299665
+9,Setup1,8,IQ Test,6,1,0,Baixa carga cognitiva,0.3389680324287314
+9,Setup1,8,IQ Test,7,1,0,Baixa carga cognitiva,0.29885842755904485
+9,Setup1,8,IQ Test,8,1,0,Baixa carga cognitiva,0.3457420783514025
+9,Setup1,8,IQ Test,9,1,0,Baixa carga cognitiva,0.33916424450406196
+9,Setup1,8,IQ Test,10,1,0,Baixa carga cognitiva,0.325872555682193
+9,Setup1,8,IQ Test,11,1,0,Baixa carga cognitiva,0.49985211214029335
+9,Setup1,8,IQ Test,12,1,0,Baixa carga cognitiva,0.30776371484067006
+9,Setup1,8,IQ Test,13,1,0,Baixa carga cognitiva,0.1601853442660426
+9,Setup1,8,IQ Test,14,1,0,Baixa carga cognitiva,0.24354101363881311
+9,Setup1,8,IQ Test,15,1,0,Baixa carga cognitiva,0.3258213056284709
+9,Setup1,8,IQ Test,16,1,0,Baixa carga cognitiva,0.41002606642713724
+9,Setup1,8,IQ Test,17,1,0,Baixa carga cognitiva,0.45226469919391626
+9,Setup1,8,IQ Test,18,1,1,Alta carga cognitiva,0.5541082204199255
+10,Setup1,1,Baseline,0,0,0,Baixa carga cognitiva,0.32043846911611024
+10,Setup1,1,Baseline,1,0,0,Baixa carga cognitiva,0.4886834028506629
+10,Setup1,1,Baseline,2,0,0,Baixa carga cognitiva,0.4000457722200555
+10,Setup1,10,Neutral,0,0,0,Baixa carga cognitiva,0.40434289937695883
+10,Setup1,2,Math Test,0,1,0,Baixa carga cognitiva,0.42570358326380453
+10,Setup1,2,Math Test,1,1,1,Alta carga cognitiva,0.6012405146994672
+10,Setup1,2,Math Test,2,1,1,Alta carga cognitiva,0.6430628836185603
+10,Setup1,2,Math Test,3,1,1,Alta carga cognitiva,0.6552433864025813
+10,Setup1,2,Math Test,4,1,1,Alta carga cognitiva,0.6036713571229404
+10,Setup1,2,Math Test,5,1,1,Alta carga cognitiva,0.5458220498009372
+10,Setup1,2,Math Test,6,1,0,Baixa carga cognitiva,0.4637220358111915
+10,Setup1,2,Math Test,7,1,1,Alta carga cognitiva,0.5164230562243868
+10,Setup1,2,Math Test,8,1,1,Alta carga cognitiva,0.5922208216027354
+10,Setup1,2,Math Test,9,1,1,Alta carga cognitiva,0.5654943509229012
+10,Setup1,4,Neutral,0,0,1,Alta carga cognitiva,0.5102565676241695
+10,Setup1,5,Stroop Test,0,1,1,Alta carga cognitiva,0.5569085183352076
+10,Setup1,5,Stroop Test,1,1,1,Alta carga cognitiva,0.5341990542014701
+10,Setup1,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6153384488058451
+10,Setup1,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5062793194659513
+10,Setup1,5,Stroop Test,4,1,1,Alta carga cognitiva,0.5028035489681758
+10,Setup1,5,Stroop Test,5,1,1,Alta carga cognitiva,0.6364374745347673
+10,Setup1,5,Stroop Test,6,1,1,Alta carga cognitiva,0.67195801110806
+10,Setup1,5,Stroop Test,7,1,1,Alta carga cognitiva,0.6331105590960399
+10,Setup1,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5922734268608302
+10,Setup1,5,Stroop Test,9,1,1,Alta carga cognitiva,0.6759368591228107
+10,Setup1,5,Stroop Test,10,1,1,Alta carga cognitiva,0.6633958943630917
+10,Setup1,7,Neutral,0,0,1,Alta carga cognitiva,0.5316328362378034
+10,Setup1,8,IQ Test,0,1,0,Baixa carga cognitiva,0.3740066329769792
+10,Setup1,8,IQ Test,1,1,0,Baixa carga cognitiva,0.4458419587349065
+10,Setup1,8,IQ Test,2,1,1,Alta carga cognitiva,0.5396596318137622
+10,Setup1,8,IQ Test,3,1,1,Alta carga cognitiva,0.501718156681819
+10,Setup1,8,IQ Test,4,1,0,Baixa carga cognitiva,0.45418762881134445
+10,Setup1,8,IQ Test,5,1,1,Alta carga cognitiva,0.5425520397456397
+10,Setup1,8,IQ Test,6,1,1,Alta carga cognitiva,0.6163929653598068
+10,Setup1,8,IQ Test,7,1,1,Alta carga cognitiva,0.6414246440326022
+10,Setup1,8,IQ Test,8,1,1,Alta carga cognitiva,0.5251156917860473
+10,Setup1,8,IQ Test,9,1,1,Alta carga cognitiva,0.5156116882070179
+10,Setup1,8,IQ Test,10,1,1,Alta carga cognitiva,0.6391575886837995
+10,Setup1,8,IQ Test,11,1,1,Alta carga cognitiva,0.6653228736687143
+10,Setup1,8,IQ Test,12,1,1,Alta carga cognitiva,0.6996214886289237
+10,Setup1,8,IQ Test,13,1,1,Alta carga cognitiva,0.6755167734787877
+10,Setup1,8,IQ Test,14,1,1,Alta carga cognitiva,0.5842628882856667
+10,Setup1,8,IQ Test,15,1,0,Baixa carga cognitiva,0.42269712422144806
+10,Setup1,8,IQ Test,16,1,0,Baixa carga cognitiva,0.4509313907016598
+10,Setup1,8,IQ Test,17,1,1,Alta carga cognitiva,0.5983216803622463
+10,Setup1,8,IQ Test,18,1,1,Alta carga cognitiva,0.55206344564694
+11,Setup1,1,Baseline,0,0,0,Baixa carga cognitiva,0.3311525399832247
+11,Setup1,1,Baseline,1,0,0,Baixa carga cognitiva,0.470012158212034
+11,Setup1,1,Baseline,2,0,1,Alta carga cognitiva,0.5589587538555978
+11,Setup1,2,Math Test,0,1,0,Baixa carga cognitiva,0.4865146884472876
+11,Setup1,2,Math Test,1,1,1,Alta carga cognitiva,0.5735948108082869
+11,Setup1,2,Math Test,2,1,1,Alta carga cognitiva,0.6056721782176206
+11,Setup1,2,Math Test,3,1,1,Alta carga cognitiva,0.6112015484416106
+11,Setup1,2,Math Test,4,1,1,Alta carga cognitiva,0.610182525664599
+11,Setup1,2,Math Test,5,1,1,Alta carga cognitiva,0.617693923075204
+11,Setup1,2,Math Test,6,1,1,Alta carga cognitiva,0.5755214690357837
+12,Setup2,10,Neutral,0,0,1,Alta carga cognitiva,0.5857685705846919
+12,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.41535020221449803
+12,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.4687158126295325
+12,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.4086311630963234
+12,Setup2,18,Neutral,0,0,1,Alta carga cognitiva,0.573097678408624
+12,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.5328426085114709
+12,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.5556956530007396
+12,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.5501638631578812
+12,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.5110781211594213
+12,Setup2,2,Math Test,4,1,0,Baixa carga cognitiva,0.49412443689507907
+12,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.602943813268831
+12,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.625764483816747
+12,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.5988768415322816
+12,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.6073765108733479
+12,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.6240835488391178
+12,Setup2,23,Neutral,0,0,1,Alta carga cognitiva,0.5485261461193006
+12,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.5406589008154616
+12,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.5697019012726903
+12,Setup2,4,Neutral,0,0,1,Alta carga cognitiva,0.5372563589109396
+12,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.5752266719368143
+12,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.5894722266285038
+12,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.587017008441369
+12,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6167751598383584
+12,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.6374286972009316
+12,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.48365194730328337
+12,Setup2,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.43984851513833645
+12,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.6153321399451258
+12,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.6086943769221702
+12,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.5293812682136733
+12,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5324600067082693
+12,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.4548993846024671
+12,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.5693493883989154
+12,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.6409056834544051
+12,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.6289066077647864
+12,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.6135926411704223
+12,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.5698719082095848
+12,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.5465841424075772
+12,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.5745058622418501
+12,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.512671440336431
+12,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.6060305911607223
+12,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.6032406152510467
+12,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.6446024917781042
+12,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.5913716810384235
+12,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.4903127349192147
+12,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.5366141381193505
+12,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.614961432191619
+12,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.602885694756433
+12,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.5881546944687538
+12,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.5869877401756906
+12,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.5758676261557031
+13,Setup2,1,Baseline,0,0,1,Alta carga cognitiva,0.5568779775458014
+13,Setup2,1,Baseline,1,0,1,Alta carga cognitiva,0.5970901174714169
+13,Setup2,1,Baseline,2,0,1,Alta carga cognitiva,0.5964046128247188
+13,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.5150912701743477
+13,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.5880985594113896
+13,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.6749193470399778
+14,Setup2,1,Baseline,1,0,0,Baixa carga cognitiva,0.25898833481849237
+14,Setup2,1,Baseline,2,0,0,Baixa carga cognitiva,0.3852591801236272
+14,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.2791364520983263
+14,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.43751230852000267
+14,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.29322351437656635
+14,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.21632802972813583
+14,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.44468231086456633
+14,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.5251482732358992
+14,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.525102031618547
+14,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.6168729469629766
+14,Setup2,2,Math Test,4,1,0,Baixa carga cognitiva,0.4121625225308018
+14,Setup2,2,Math Test,5,1,0,Baixa carga cognitiva,0.4723166801196967
+14,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.3966107451485452
+14,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.3243627058778167
+14,Setup2,2,Math Test,8,1,0,Baixa carga cognitiva,0.4270907856669855
+14,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.39799188446116057
+14,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.4256969829571537
+14,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.5104049843033343
+14,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.35478984649047524
+14,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.2378143065503507
+14,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.5540537744893371
+14,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6326568973928851
+14,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6421966956817831
+14,Setup2,5,Stroop Test,3,1,0,Baixa carga cognitiva,0.49686490125599786
+14,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.38088868473547866
+14,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.4717160508606874
+14,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.5123678485148012
+14,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.49224566665698405
+14,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5498331363816928
+14,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.5092419262234723
+14,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5072401891972138
+14,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.22044719401065824
+14,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.5237675150191433
+14,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.6259120777628993
+14,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.5966331249473119
+14,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.5846416360040733
+14,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.544437959929799
+14,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.5300867246401001
+14,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.5769232220326256
+14,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.518333480195365
+14,Setup2,8,IQ Test,8,1,0,Baixa carga cognitiva,0.49285989391287566
+14,Setup2,8,IQ Test,9,1,0,Baixa carga cognitiva,0.3033377245522955
+14,Setup2,8,IQ Test,10,1,0,Baixa carga cognitiva,0.29164893438259826
+14,Setup2,8,IQ Test,11,1,0,Baixa carga cognitiva,0.44410696027133423
+14,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.4741357096599659
+14,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.44265243419669675
+14,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.5552766155044877
+14,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.6186282282636039
+14,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.6329264519743529
+14,Setup2,8,IQ Test,17,1,0,Baixa carga cognitiva,0.4792313791789431
+14,Setup2,8,IQ Test,18,1,0,Baixa carga cognitiva,0.4214186529882216
+15,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.30065570117508705
+15,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.39248312171620797
+15,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.5538087883728974
+15,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.31533717049837146
+15,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.32931420401696126
+15,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.5493067010043183
+15,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.5302427503597384
+15,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.6003377484408287
+15,Setup2,2,Math Test,3,1,0,Baixa carga cognitiva,0.3648133721711708
+15,Setup2,2,Math Test,4,1,0,Baixa carga cognitiva,0.3909927344547584
+15,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.6505656250565602
+15,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.5261266465809
+15,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.45486489385619594
+15,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.6052712340309757
+15,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.6568278725249265
+15,Setup2,23,Neutral,0,0,1,Alta carga cognitiva,0.5642513631762094
+15,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.5702453206228656
+15,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.5065404421997222
+15,Setup2,4,Neutral,0,0,1,Alta carga cognitiva,0.5599191676758242
+15,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.6461365930807699
+15,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.5855879056559586
+15,Setup2,5,Stroop Test,2,1,0,Baixa carga cognitiva,0.4564123986341491
+15,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5030843134209632
+15,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.5567459353590343
+15,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.5910402518616662
+15,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.4696319884881513
+15,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.5415613797875374
+15,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.49341756858433083
+15,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.32780544844118226
+15,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.6558053523811299
+15,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.6793870576520086
+15,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.6329042594240133
+15,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.5262868147030434
+15,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.29598908964376286
+15,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.3027201239210536
+15,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.3875190515352615
+15,Setup2,8,IQ Test,7,1,0,Baixa carga cognitiva,0.4120562844347933
+15,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.5548755108210849
+15,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.5906461748377406
+15,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.6261565145840898
+15,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.6162307214201118
+15,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.5060972577322945
+15,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.4989791520145277
+15,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.6455951885987018
+15,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.590411727363371
+15,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.5924555283926429
+15,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.6594625754052562
+15,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.6254147773185044
+17,Setup2,1,Baseline,0,0,0,Baixa carga cognitiva,0.41254431824286597
+17,Setup2,1,Baseline,1,0,1,Alta carga cognitiva,0.5287597569683715
+17,Setup2,1,Baseline,2,0,1,Alta carga cognitiva,0.6663172292485964
+17,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.49467245676003485
+17,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.6397066479044289
+17,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.38350904719557805
+17,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.18435749407886617
+17,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.47944984473718333
+17,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.6027282728554978
+17,Setup2,2,Math Test,2,1,0,Baixa carga cognitiva,0.4277205675348983
+17,Setup2,2,Math Test,3,1,0,Baixa carga cognitiva,0.4424445154435234
+17,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.6620157875156271
+17,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.5716826179618338
+17,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.4869823885893731
+17,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.3413371197596361
+17,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.6179026844351994
+17,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.5673312719280889
+17,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.3783068884543436
+17,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.43665664579453256
+17,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.33622112463395315
+17,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.187099932851647
+17,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.3675951366816138
+17,Setup2,5,Stroop Test,1,1,0,Baixa carga cognitiva,0.4369380863913614
+17,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6129424490258841
+17,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.7037952997175589
+17,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.6933070183625213
+17,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.5530334532038834
+17,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.5285914286140873
+17,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.3210715255765642
+17,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.43103678834738113
+17,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.4407388858113964
+17,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.4271661373613569
+17,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.3592385134522702
+17,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.33451359751846815
+17,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.5881459005880987
+17,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.6262668679817806
+17,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.31868532477695977
+17,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.4485754553687406
+17,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.5587069448643024
+17,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.5941005474939638
+17,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.6114213592463722
+17,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.6247796548184729
+17,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.5935267969109248
+17,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.49834297022566165
+17,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.3758239650162199
+17,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.3491900326003881
+17,Setup2,8,IQ Test,17,1,0,Baixa carga cognitiva,0.3631322628412315
+17,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.5625632160350618
+18,Setup2,1,Baseline,2,0,0,Baixa carga cognitiva,0.10591337543991497
+18,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.3292555268311906
+18,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.22768550257571993
+18,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.20777489333716376
+18,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.41831916709518574
+18,Setup2,2,Math Test,1,1,0,Baixa carga cognitiva,0.4587792849718329
+18,Setup2,2,Math Test,2,1,0,Baixa carga cognitiva,0.465689441244821
+18,Setup2,2,Math Test,3,1,0,Baixa carga cognitiva,0.46812384837450416
+18,Setup2,2,Math Test,4,1,0,Baixa carga cognitiva,0.35968949210305684
+18,Setup2,2,Math Test,5,1,0,Baixa carga cognitiva,0.38653563956222736
+18,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.34414428485774917
+18,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.48555263845875685
+18,Setup2,2,Math Test,8,1,0,Baixa carga cognitiva,0.2728322423096603
+18,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.21888234633047995
+18,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.09922183865094934
+18,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.2099618268646619
+18,Setup2,5,Stroop Test,1,1,0,Baixa carga cognitiva,0.2272391466534805
+18,Setup2,5,Stroop Test,2,1,0,Baixa carga cognitiva,0.36365734446297016
+18,Setup2,5,Stroop Test,3,1,0,Baixa carga cognitiva,0.24803049831712315
+18,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.23929019906071758
+18,Setup2,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.3025936606177
+18,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.2762841153144694
+18,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.3207751763790011
+18,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.3761670996337462
+18,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.3774286385598624
+18,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.13153361798106705
+18,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.21892029216118283
+18,Setup2,8,IQ Test,1,1,0,Baixa carga cognitiva,0.12210688054704212
+18,Setup2,8,IQ Test,2,1,0,Baixa carga cognitiva,0.3609849571969484
+18,Setup2,8,IQ Test,3,1,0,Baixa carga cognitiva,0.47294924064166033
+18,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.46097842793094584
+18,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.46586432180767107
+18,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.48422712191134004
+18,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.5283418313067517
+18,Setup2,8,IQ Test,8,1,0,Baixa carga cognitiva,0.4164783819205221
+18,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.4261230834136227
+18,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.38517685321938216
+18,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.36021722396591194
+18,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.25950008368117294
+19,Setup2,10,Neutral,0,0,1,Alta carga cognitiva,0.6948630796185329
+19,Setup2,12,Neutral,0,0,1,Alta carga cognitiva,0.774771671517748
+19,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.7064852133759907
+19,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.6600543309984436
+19,Setup2,18,Neutral,0,0,1,Alta carga cognitiva,0.7375795152573908
+19,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.4045849677576134
+19,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.7164309294629464
+19,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.7134162492260935
+19,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.7336019402223093
+19,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.7415201900886056
+19,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.747792500449017
+19,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.7253584115054833
+19,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.7233547627401914
+19,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.7338957159128952
+19,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.7502484100866209
+19,Setup2,23,Neutral,0,0,1,Alta carga cognitiva,0.6829187194540822
+19,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.6662184605469942
+19,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.7534992880883788
+19,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.6345931060751104
+19,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6998928240863703
+19,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.676566514318147
+19,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6852066263200941
+19,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.6858325196133445
+19,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.6178988221210039
+19,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.64551199059993
+19,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.7094811871522727
+19,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.7470917377971054
+19,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.7460787996408372
+19,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.7276481329001239
+19,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.7292634576580822
+19,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.7555312102512368
+19,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.7053474285204681
+19,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.6406675101213508
+19,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.6679290080498357
+19,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.7436186494844076
+19,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.7392280153595101
+19,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.7750479037012078
+19,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.7663671522399311
+19,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.7032396154792313
+19,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.6929376799309082
+19,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.6773335558945732
+19,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.7200042962256278
+19,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.6833136601659899
+19,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.6212301532121494
+19,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.7198215858352367
+19,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.6344120242307587
+19,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.5719580872880685
+19,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.6615634589001925
+20,Setup2,1,Baseline,2,0,0,Baixa carga cognitiva,0.440540743886781
+20,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.421420789684321
+20,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.1633345107498086
+20,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.47239793090104343
+20,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.45438128582039605
+20,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.594680450541395
+20,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.6673446875682117
+20,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.6533713711456681
+20,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.6613452652300282
+20,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.6265006637278596
+20,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.6194050568610229
+20,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.5690670966256718
+20,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.552128751406296
+20,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.5438274042221424
+20,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.5179774036997761
+20,Setup2,23,Neutral,0,0,1,Alta carga cognitiva,0.5931361898204899
+20,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.5174264784177498
+20,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.5485124712656588
+20,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.4561605481138697
+20,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.4436116748322156
+20,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6053895381956486
+20,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.5377792633214149
+20,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5438509589735955
+20,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.5136893371873816
+20,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.4491195734344301
+20,Setup2,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.42286102019298205
+20,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.5676519947740405
+20,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5578003207930945
+20,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.4967689552353003
+20,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5967105502896768
+20,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.5252140894372435
+20,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.5371928812421587
+20,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.5840631639269184
+20,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.5541561465733185
+20,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.5726803553959483
+20,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.5696475665227384
+20,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.5389225701189899
+20,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.5590510769030543
+20,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.5450690181358209
+20,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.516137013257994
+20,Setup2,8,IQ Test,10,1,0,Baixa carga cognitiva,0.4883008057897526
+20,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.571690664361165
+20,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.5668988314946716
+20,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.5720226105906182
+20,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.5766104218091318
+20,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.5777048978134324
+20,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.5693345164529702
+20,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.5954036499208497
+20,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.5510356504710123
+21,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.4614208006305599
+21,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.49680142537738725
+21,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.3745594378377575
+21,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.3803098598078482
+21,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.5283738572996214
+21,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.5586985511719914
+21,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.5865719448006036
+21,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.6140897056041036
+21,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.5925669462049742
+21,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.5352906230476678
+21,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.48928653225708946
+21,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.47323763973491006
+21,Setup2,2,Math Test,8,1,0,Baixa carga cognitiva,0.4492662446627903
+21,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.5276189644470299
+21,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.390335734020589
+21,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.345636252061893
+21,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.5647876985260821
+21,Setup2,4,Neutral,0,0,1,Alta carga cognitiva,0.5272123316825769
+21,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.4032500124760064
+21,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.5293528759727665
+21,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.5413185014239823
+21,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5256806671093521
+21,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.37833172620941946
+21,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.44003404928380263
+21,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.5304031890493554
+21,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.5673080206533317
+21,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.6460185351245741
+21,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.5942000048058779
+21,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.46506577507048275
+21,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.36656839945557346
+21,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.413941959764158
+21,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.502754414291956
+21,Setup2,8,IQ Test,2,1,0,Baixa carga cognitiva,0.4272312566033578
+21,Setup2,8,IQ Test,3,1,0,Baixa carga cognitiva,0.48196902813839637
+21,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.5506878129195719
+21,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.517206377987263
+21,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.37954699185267077
+21,Setup2,8,IQ Test,7,1,0,Baixa carga cognitiva,0.33705798814815924
+21,Setup2,8,IQ Test,8,1,0,Baixa carga cognitiva,0.45438635926456533
+21,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.4117996062033384
+21,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.4476154197022974
+21,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.4700721042350191
+21,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.47803168878428987
+21,Setup2,8,IQ Test,17,1,0,Baixa carga cognitiva,0.43067978728347805
+21,Setup2,8,IQ Test,18,1,0,Baixa carga cognitiva,0.44467956161183037
+22,Setup2,1,Baseline,2,0,1,Alta carga cognitiva,0.5048624155529459
+22,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.07100497141317264
+22,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.5376570306148647
+22,Setup2,2,Math Test,1,1,0,Baixa carga cognitiva,0.4936423116064159
+22,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.6481457041953486
+22,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.6528418715492644
+22,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.6451866120112516
+22,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.6554235579430115
+22,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.5798178128903878
+22,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.6598066043488918
+22,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.6526004255568564
+22,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.6331646525680221
+22,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.46156897079535336
+22,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.4708134525758154
+22,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.6140386456652002
+22,Setup2,4,Neutral,0,0,1,Alta carga cognitiva,0.5853743013435461
+22,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.6409620049538441
+22,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6356173121813021
+22,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.5990568189453406
+22,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5112904609580405
+22,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.47443039738449505
+22,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.5556943747364226
+22,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.5797643935526994
+22,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.4271256210347819
+22,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.35837096748049474
+22,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.48421620022124573
+22,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5595952124306651
+22,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.48555844413461713
+22,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.33389075369851434
+22,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.549304711322503
+22,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.5863529316968182
+22,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.7077244100526744
+22,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.5431386608017521
+22,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.5211542257327824
+22,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.6686917813608512
+22,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.5303328093854153
+22,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.5877380584692269
+22,Setup2,8,IQ Test,10,1,0,Baixa carga cognitiva,0.4537412367991836
+22,Setup2,8,IQ Test,11,1,0,Baixa carga cognitiva,0.4398139750224526
+22,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.5081916857071267
+22,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.45148907340910666
+22,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.4257118928523207
+23,Setup2,1,Baseline,1,0,1,Alta carga cognitiva,0.5857745680877517
+23,Setup2,1,Baseline,2,0,0,Baixa carga cognitiva,0.4407697456677066
+23,Setup2,10,Neutral,0,0,1,Alta carga cognitiva,0.5997053557226472
+23,Setup2,12,Neutral,0,0,1,Alta carga cognitiva,0.5650224166367334
+23,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.6168047044393103
+23,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.3270565920477206
+23,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.629678008270255
+23,Setup2,2,Math Test,3,1,0,Baixa carga cognitiva,0.33253009486833673
+23,Setup2,2,Math Test,4,1,0,Baixa carga cognitiva,0.3794350256414563
+23,Setup2,2,Math Test,5,1,0,Baixa carga cognitiva,0.4570876608343429
+23,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.47066289753429297
+23,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.5250820154794374
+23,Setup2,2,Math Test,8,1,0,Baixa carga cognitiva,0.4791047647795184
+23,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.3085354302388112
+23,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.4111869272784453
+23,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.40307980035398544
+23,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.3688539080422494
+23,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.42419938625278786
+23,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.6325685530497633
+23,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6402468313673834
+23,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6513414580077417
+23,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6580386531644472
+23,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.6305440024458905
+23,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.6133303584267723
+23,Setup2,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.49730183274187545
+23,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.42926465607029923
+23,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.2953198587045281
+23,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.31731737790711195
+23,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.42289325173442543
+23,Setup2,7,Neutral,0,0,1,Alta carga cognitiva,0.5230655725052165
+23,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.34019603709550544
+23,Setup2,8,IQ Test,1,1,0,Baixa carga cognitiva,0.4836489586859395
+23,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.5095487264330075
+23,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.5485983434723064
+23,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.5566827029973432
+23,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.42765619595845517
+23,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.5044121680207377
+23,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.5263398683304368
+23,Setup2,8,IQ Test,8,1,0,Baixa carga cognitiva,0.4486166554031818
+23,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.5751398510694776
+23,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.6695794751317113
+23,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.5858905200286906
+23,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.5609619414003107
+23,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.30223457258192016
+23,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.4216204416890123
+23,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.6786928282438206
+23,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.6660894854973418
+23,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.5709637056664288
+23,Setup2,8,IQ Test,18,1,0,Baixa carga cognitiva,0.33379742282336144
+24,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.19529663069762732
+24,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.12546265436401602
+24,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.2986101334959259
+24,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.6216712034489114
+24,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.13925096933914918
+24,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.3036395643400325
+24,Setup2,2,Math Test,1,1,0,Baixa carga cognitiva,0.33946715887697604
+24,Setup2,2,Math Test,2,1,0,Baixa carga cognitiva,0.21853230248525712
+24,Setup2,2,Math Test,3,1,0,Baixa carga cognitiva,0.25703596916252547
+24,Setup2,2,Math Test,4,1,0,Baixa carga cognitiva,0.3348117046627248
+24,Setup2,2,Math Test,5,1,0,Baixa carga cognitiva,0.43545146669045354
+24,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.4108692644894822
+24,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.3381303280155916
+24,Setup2,2,Math Test,8,1,0,Baixa carga cognitiva,0.27686355400533813
+24,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.24584814490997434
+24,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.3481489766669649
+24,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.35957857671447435
+24,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.17779864614672117
+24,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.2619528907528308
+24,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.4899973979182296
+24,Setup2,5,Stroop Test,1,1,0,Baixa carga cognitiva,0.33675944478950726
+24,Setup2,5,Stroop Test,2,1,0,Baixa carga cognitiva,0.18882878784168372
+24,Setup2,5,Stroop Test,3,1,0,Baixa carga cognitiva,0.30737937187669256
+24,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.4312710322554213
+24,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.36721451541180516
+24,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.5132522042721784
+24,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.5193148886158591
+24,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5010184609561872
+24,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.20091021584031746
+24,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.1755195715782032
+24,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.0857947092894098
+24,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.3445891243400365
+24,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.2973219945722936
+24,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.33476389140121726
+24,Setup2,8,IQ Test,7,1,0,Baixa carga cognitiva,0.4081868932450817
+24,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.5490860879892316
+24,Setup2,8,IQ Test,11,1,0,Baixa carga cognitiva,0.4582535108188167
+24,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.4393086249783238
+24,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.3421032601175753
+24,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.38135228436983964
+24,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.3608408421091871
+24,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.2838212394027896
+24,Setup2,8,IQ Test,17,1,0,Baixa carga cognitiva,0.32094557654420314
+24,Setup2,8,IQ Test,18,1,0,Baixa carga cognitiva,0.37842464916978014
+25,Setup2,12,Neutral,0,0,1,Alta carga cognitiva,0.575975069514192
+25,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.43730828470532523
+25,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.5566323239467091
+25,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.3916254811236987
+25,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.4384775830223261
+25,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.5455264492119803
+25,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.6079549471152436
+25,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.6072693444115376
+25,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.59679789358104
+25,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.6523760106819567
+25,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.6032059239187573
+25,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.5873140658159869
+25,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.5291883227654143
+25,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.5056838305606056
+25,Setup2,23,Neutral,0,0,1,Alta carga cognitiva,0.508564417549145
+25,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.5976808148345346
+25,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.587754895467796
+25,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.46101662898181717
+25,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.40382752455721727
+25,Setup2,5,Stroop Test,1,1,0,Baixa carga cognitiva,0.4843534257583529
+25,Setup2,5,Stroop Test,2,1,0,Baixa carga cognitiva,0.48822489992920587
+25,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6144139650181826
+25,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.5742760021813198
+25,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.5400173954725463
+25,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.5688477525556603
+25,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.5251125006184025
+25,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5433907165764545
+25,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.4877771818304784
+25,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5289406099030698
+25,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.4008964237688919
+25,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.34793696218862474
+25,Setup2,8,IQ Test,1,1,0,Baixa carga cognitiva,0.3484794383839228
+25,Setup2,8,IQ Test,2,1,0,Baixa carga cognitiva,0.4336747675117038
+25,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.5472940025834762
+25,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.6386213013550147
+25,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.6171093711169576
+25,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.4217016041889853
+25,Setup2,8,IQ Test,7,1,0,Baixa carga cognitiva,0.43058095938673385
+25,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.6157827190828038
+25,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.5355944300328493
+25,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.5277728976920786
+25,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.6361886438681693
+25,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.5786085457350482
+25,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.45152405568801884
+25,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.42469461982956797
+25,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.45113488460006046
+25,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.5954544146805533
+25,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.6123738233826002
+25,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.6203034772766527
+26,Setup2,1,Baseline,1,0,0,Baixa carga cognitiva,0.49288917874855476
+26,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.35177898613872505
+26,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.2768407569281899
+26,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.3729459016215695
+26,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.08206132677089945
+26,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.6578370837766715
+26,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.5122739093329689
+26,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.534121842995219
+26,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.5473345461319553
+26,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.5980912667655052
+26,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.48627715642766356
+26,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.5674438565801991
+26,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.5572089870019723
+26,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.6482585931305708
+26,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.7232860100263864
+26,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.51301055067437
+26,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.5023815819134589
+26,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.5587187890219132
+26,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.6247894595524122
+26,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.6568038241158464
+26,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.6430144192704063
+27,Setup2,1,Baseline,0,0,1,Alta carga cognitiva,0.5014987273152934
+27,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.4589805928246332
+27,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.48238487365824423
+27,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.6782382064930466
+27,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.6634228293820044
+27,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.47889092472086164
+27,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.4012345682128721
+27,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.5487337739157687
+27,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.2728808461838279
+27,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.4357223639109445
+27,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.5381029713914942
+27,Setup2,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.4830259824414916
+27,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.5243732481943058
+27,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.4780158151707933
+27,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.4768227148738776
+27,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.39618777230892605
+27,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.645356028053659
+27,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.6455621035830691
+27,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.5700632185067062
+27,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.5252905785586899
+27,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.46674617362247905
+27,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.4279667433792953
+27,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.5534955089674394
+27,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.5385041697841504
+27,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.5916625472280179
+27,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.5546044661019196
+27,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.5800419963612566
+27,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.6640265506866153
+27,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.6502667894577953
+27,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.5805623925768707
+27,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.5524903198076568
+27,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.6278293793213104
+27,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.6613276787392441
+27,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.6519788441149033
+28,Setup2,1,Baseline,0,0,0,Baixa carga cognitiva,0.1975720727387759
+28,Setup2,1,Baseline,1,0,0,Baixa carga cognitiva,0.32445735086894245
+28,Setup2,1,Baseline,2,0,0,Baixa carga cognitiva,0.31764074188417923
+28,Setup2,10,Neutral,0,0,1,Alta carga cognitiva,0.5636157355527783
+28,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.32901213561164033
+28,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.5181202846345366
+28,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.3027681269062049
+28,Setup2,18,Neutral,0,0,1,Alta carga cognitiva,0.574377195295311
+28,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.46891867441580043
+28,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.5140390649890882
+28,Setup2,2,Math Test,2,1,0,Baixa carga cognitiva,0.48729232158262187
+28,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.5283684379252158
+28,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.5312036921282134
+28,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.5544239889646793
+28,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.46204132411999915
+28,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.49885450122121927
+28,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.5521907201620244
+28,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.4054382055162461
+28,Setup2,23,Neutral,0,0,1,Alta carga cognitiva,0.5482491709150986
+28,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.5747418506878126
+28,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.44780132510916243
+28,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.4446731407948956
+28,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.5145713289172558
+28,Setup2,5,Stroop Test,1,1,0,Baixa carga cognitiva,0.3664439659389026
+28,Setup2,5,Stroop Test,2,1,0,Baixa carga cognitiva,0.27072040092390176
+28,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5049079975970091
+28,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.4638760428652065
+28,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.2896793743886727
+28,Setup2,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.2866422451209428
+28,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.3778355161682613
+28,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.569644176970147
+28,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.4461652859441384
+28,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.3469150342904437
+28,Setup2,7,Neutral,0,0,1,Alta carga cognitiva,0.5238063742083253
+28,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.33934591726282415
+28,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.5636437582494092
+28,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.6295537592034889
+28,Setup2,8,IQ Test,3,1,0,Baixa carga cognitiva,0.49192728190027624
+28,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.4964152865710545
+28,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.6194875661567947
+28,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.5093583503729477
+28,Setup2,8,IQ Test,7,1,0,Baixa carga cognitiva,0.4126874980207774
+28,Setup2,8,IQ Test,8,1,0,Baixa carga cognitiva,0.48901524852636347
+28,Setup2,8,IQ Test,9,1,0,Baixa carga cognitiva,0.41292573875895694
+28,Setup2,8,IQ Test,10,1,0,Baixa carga cognitiva,0.4582482812887619
+28,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.5039391009397357
+28,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.4306453207220127
+28,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.4657021318292156
+28,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.3559321859324258
+28,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.3305704970472764
+28,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.4333376270162651
+28,Setup2,8,IQ Test,17,1,0,Baixa carga cognitiva,0.45046910403732454
+28,Setup2,8,IQ Test,18,1,0,Baixa carga cognitiva,0.4362051070450069
+29,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.19631798912741844
+29,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.36474623531087186
+29,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.3729803827167562
+29,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.3747930877396899
+29,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.3523137988810751
+29,Setup2,2,Math Test,1,1,0,Baixa carga cognitiva,0.32091537809264176
+29,Setup2,2,Math Test,2,1,0,Baixa carga cognitiva,0.3118245518118902
+29,Setup2,2,Math Test,3,1,0,Baixa carga cognitiva,0.3547765842626517
+29,Setup2,2,Math Test,4,1,0,Baixa carga cognitiva,0.47521761682808933
+29,Setup2,2,Math Test,5,1,0,Baixa carga cognitiva,0.4839791839679403
+29,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.4209999626130177
+29,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.49083018273162604
+29,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.5772614876163864
+29,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.46563279800098695
+29,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.37022255762182216
+29,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.4949422563458955
+29,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.4177218945753955
+29,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.20116844390777802
+29,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.4918051238105984
+29,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.5595690831252741
+29,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.5883886677247151
+29,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5209433904379592
+29,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.45180751669687375
+29,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.44911177610871694
+29,Setup2,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.30764642641159806
+29,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.3526782277653715
+29,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.401852973423547
+29,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.29482468499077435
+29,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.3829583848963131
+29,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.3785265542648374
+29,Setup2,8,IQ Test,1,1,0,Baixa carga cognitiva,0.48635117199261896
+29,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.5608304389559173
+29,Setup2,8,IQ Test,3,1,0,Baixa carga cognitiva,0.4527521109527697
+29,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.38066922581124424
+29,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.24009501640753028
+29,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.3180973702121105
+29,Setup2,8,IQ Test,7,1,0,Baixa carga cognitiva,0.4583469188535384
+29,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.5210038400918816
+29,Setup2,8,IQ Test,11,1,0,Baixa carga cognitiva,0.42340713599162705
+29,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.363723298402475
+29,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.3922369714212497
+29,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.5235781104712413
+29,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.4741742693436512
+29,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.40464421302954606
+29,Setup2,8,IQ Test,17,1,0,Baixa carga cognitiva,0.4998505543430487
+29,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.5511565917077964
+30,Setup2,1,Baseline,1,0,1,Alta carga cognitiva,0.5979468250257974
+30,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.45887064072124
+30,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.3349702733456976
+30,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.6004096123046146
+30,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.592273030567402
+30,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.4478922347895093
+30,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.32382739977758335
+30,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.5523792292100269
+30,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.634647333113454
+30,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.6037601248872679
+30,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.5772326896086352
+30,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.5067348292988463
+30,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.46656911721094774
+30,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.48111576404646234
+30,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.5303240450816101
+30,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.6168160130552087
+30,Setup2,23,Neutral,0,0,1,Alta carga cognitiva,0.5931360078436234
+30,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.6004179883799937
+30,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.6002818691570647
+30,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.6256643495565665
+30,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6731840095108912
+30,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6930019908422936
+30,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6111498848881737
+30,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.573545039023062
+30,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.5752611841233313
+30,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.6661325037010364
+30,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.6317511499714726
+30,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5793297341301562
+30,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.613698800836014
+30,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.6267417356995028
+30,Setup2,7,Neutral,0,0,1,Alta carga cognitiva,0.505297527420203
+30,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.6169023737494015
+30,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.6612507272549083
+30,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.7022653224526829
+30,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.6930217597614
+30,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.6311714181201786
+30,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.6249130733942274
+30,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.6704664151622425
+30,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.541473355488925
+30,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.5270682249771017
+30,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.602459777282941
+30,Setup2,8,IQ Test,10,1,0,Baixa carga cognitiva,0.4899394436621578
+30,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.5413046577565831
+30,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.6621971424419
+30,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.6892747443751249
+30,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.699931781334723
+30,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.5955515816261953
+30,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.4750502368744191
+30,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.5109737783069596
+30,Setup2,8,IQ Test,18,1,0,Baixa carga cognitiva,0.43218731190272797
+31,Setup2,1,Baseline,0,0,1,Alta carga cognitiva,0.6437886343988238
+31,Setup2,12,Neutral,0,0,1,Alta carga cognitiva,0.5144026480532725
+31,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.3272295880375154
+31,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.6513111920906373
+31,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.440406573194102
+31,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.5462629952159542
+31,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.7086852240512199
+31,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.7364678332669863
+31,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.6968850051671458
+31,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.7650146132814124
+31,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.7550428507788425
+31,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.7283841872043986
+31,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.7340038792920902
+31,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.515540877728858
+31,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.5659367626654648
+31,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.47872877266873887
+31,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.34577212870159246
+31,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.576083462164585
+31,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6215003817648339
+31,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.7411589600406703
+31,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.7110779863503375
+31,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.7393854984440649
+31,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.5557891434103661
+31,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.7458969354373097
+31,Setup2,7,Neutral,0,0,1,Alta carga cognitiva,0.5793571956888247
+31,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.7363584326547968
+31,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.7335858456260097
+31,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.7392012903459791
+31,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.680448050863734
+31,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.6015208914026081
+31,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.7074397971475569
+31,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.7048550546457857
+31,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.6459938205193325
+31,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.5447816651370707
+31,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.6317563463721868
+31,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.6483913194048848
+31,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.5908225453869698
+31,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.6121166432268146
+31,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.6852588101928277
+31,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.6507502492361564
+31,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.45037886346192496
+31,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.5066039326919617
+31,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.6956946950889338
+31,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.7098472624387532
+32,Setup2,1,Baseline,0,0,0,Baixa carga cognitiva,0.3675740179346664
+32,Setup2,1,Baseline,1,0,1,Alta carga cognitiva,0.6734268346784215
+32,Setup2,1,Baseline,2,0,1,Alta carga cognitiva,0.5084058329314967
+32,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.29311443314650504
+32,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.2672237076836832
+32,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.39992932404553583
+32,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.40592812624534597
+32,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.27274460186723226
+32,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.49823385634883427
+32,Setup2,2,Math Test,1,1,0,Baixa carga cognitiva,0.40324536118144
+32,Setup2,2,Math Test,2,1,0,Baixa carga cognitiva,0.37308390439292644
+32,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.5196936971617029
+32,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.619889261081294
+32,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.59418487732205
+32,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.49101039810537545
+32,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.4967761026228256
+32,Setup2,2,Math Test,8,1,0,Baixa carga cognitiva,0.42179213702564367
+32,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.37935326744111936
+32,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.38951188650486784
+32,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.2710834382353224
+32,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.29435702417566567
+32,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.25261441848964034
+32,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.4426423426198183
+32,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.5889052307577944
+32,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.5016839705341716
+32,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5013074756868926
+32,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.5980119390698133
+32,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.5263055068618654
+32,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.5240328891198253
+32,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.47815507287824915
+32,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5856812269915952
+32,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.5907681186310111
+32,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5418809331271941
+32,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.3271397469317192
+32,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.5602162017112192
+32,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.5046841624387568
+32,Setup2,8,IQ Test,2,1,0,Baixa carga cognitiva,0.45520100408388825
+32,Setup2,8,IQ Test,3,1,0,Baixa carga cognitiva,0.24727448389882803
+32,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.29884312555765097
+32,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.5909356129385267
+32,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.5901997874904285
+32,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.6046865521787432
+32,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.6455691971701327
+32,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.605577342396741
+32,Setup2,8,IQ Test,10,1,0,Baixa carga cognitiva,0.4971254306732107
+32,Setup2,8,IQ Test,11,1,0,Baixa carga cognitiva,0.4906052399464958
+32,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.33280740926839764
+32,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.13714369161451506
+32,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.19706041876509275
+32,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.5590043121987311
+32,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.5130192164309396
+32,Setup2,8,IQ Test,17,1,0,Baixa carga cognitiva,0.49626535318223264
+32,Setup2,8,IQ Test,18,1,0,Baixa carga cognitiva,0.4154762984664066
+33,Setup2,1,Baseline,0,0,1,Alta carga cognitiva,0.5913287320054985
+33,Setup2,1,Baseline,1,0,1,Alta carga cognitiva,0.6571352014055102
+33,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.3300261329832873
+33,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.21996205695397256
+33,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.5617558595849803
+33,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.34865390518897166
+33,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.31133685260069227
+33,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.7232341980834206
+33,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.7444498219287156
+33,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.5393098636434014
+33,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.5868078318460245
+33,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.6097523012322469
+33,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.6395517859754818
+33,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.6454936755558024
+33,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.6714219210251422
+33,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.6804903066624509
+33,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.6722865981332812
+33,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.3697702802701196
+33,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.4622979362961596
+33,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.7163651010667229
+33,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6970769395616442
+33,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6440019013672561
+33,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6462780348175399
+33,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.676209671037071
+33,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.6342879899470114
+33,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.5914876791245494
+33,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.4976313564341142
+33,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.33735917281200517
+33,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.5297534174778966
+33,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.4973077781511798
+33,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.3196126392089225
+33,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.32822546230529853
+33,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.5601016844396166
+33,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.5415081805389793
+33,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.595513447859253
+33,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.608253111316116
+33,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.5929331814170957
+33,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.571601388684295
+33,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.5953025967453266
+33,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.6278905535662176
+33,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.6405322926999839
+33,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.5254385066601103
+33,Setup2,8,IQ Test,11,1,0,Baixa carga cognitiva,0.44939704997689556
+33,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.29292396360008116
+33,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.3092153335223071
+33,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.5868343121355031
+33,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.7206928085268732
+33,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.704920925877419
+33,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.6566746891106189
+33,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.5196446836846549
+34,Setup2,1,Baseline,0,0,0,Baixa carga cognitiva,0.12792360992382074
+34,Setup2,1,Baseline,1,0,0,Baixa carga cognitiva,0.20438002781832965
+34,Setup2,1,Baseline,2,0,0,Baixa carga cognitiva,0.29697904152541255
+34,Setup2,10,Neutral,0,0,1,Alta carga cognitiva,0.6996460636906656
+34,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.5669649068767487
+34,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.5858533638553507
+34,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.19105287334481705
+34,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.7435449107952636
+34,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.5062639533812955
+34,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.5252029907057819
+34,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.847135042961555
+34,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.843906940120115
+34,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.7797540629169053
+34,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.7405667075534237
+34,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.6505001241259182
+34,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.6798034353468724
+34,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.6584974834407646
+34,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.4137029583934798
+34,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.6068425197235192
+34,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.47194122189796656
+34,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.0003246292470438347
+34,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.7148509242339065
+34,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6445975306995253
+34,Setup2,5,Stroop Test,2,1,0,Baixa carga cognitiva,0.4741102180708708
+34,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6042046411025919
+34,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.7452763142410385
+34,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.7841487690423965
+34,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.7545793877463531
+34,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.7294429221812055
+34,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.7332774358053262
+34,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.698570302422738
+34,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.7705246272546655
+34,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.3791086774399795
+34,Setup2,8,IQ Test,1,1,0,Baixa carga cognitiva,0.20358846347135967
+34,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.6365718361140187
+34,Setup2,8,IQ Test,3,1,0,Baixa carga cognitiva,0.3313112335913414
+34,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.26004824853002595
+34,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.8697847165968428
+34,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.76140419046125
+34,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.819038431968524
+34,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.8079930426016243
+34,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.6754477406315085
+34,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.5497528227219337
+34,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.16204884137000297
+34,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.7286012371895034
+34,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.8203746353388844
+34,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.6582321269087471
+34,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.6269899734976859
+34,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.8220920317394806
+34,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.831390174963968
+35,Setup2,1,Baseline,2,0,0,Baixa carga cognitiva,0.45532534401135877
+35,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.12924164232864402
+35,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.4808387665284761
+35,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.3198388338646651
+35,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.5092052603558098
+35,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.36954116413196975
+35,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.5552864425205477
+35,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.7253293363327016
+35,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.6685475957992121
+35,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.5949129992514326
+35,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.6885739459885671
+35,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.7139635762661379
+35,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.6998462077662604
+35,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.5549984982500065
+35,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.6890545439167868
+35,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.6682746828065516
+35,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.2550471018353278
+35,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.22271148544013658
+35,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.33507783018169657
+35,Setup2,4,Neutral,0,0,1,Alta carga cognitiva,0.503895538935998
+35,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.7134719982653552
+35,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6369737885725382
+35,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.5754098719583712
+35,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5657873428036725
+35,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.5925255055981032
+35,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.5887569044456394
+35,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.6213909810972517
+35,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.5274940185424613
+35,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5368631893907775
+35,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.6187272774928552
+35,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5345662666241299
+35,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.4574553535415748
+35,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.4433481598610116
+35,Setup2,8,IQ Test,1,1,0,Baixa carga cognitiva,0.31592960096191836
+35,Setup2,8,IQ Test,2,1,0,Baixa carga cognitiva,0.40266101776432245
+35,Setup2,8,IQ Test,3,1,0,Baixa carga cognitiva,0.37119274699209115
+35,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.35968669791099095
+35,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.5203378997412647
+35,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.3806869589680104
+35,Setup2,8,IQ Test,7,1,0,Baixa carga cognitiva,0.38762130208386597
+35,Setup2,8,IQ Test,8,1,0,Baixa carga cognitiva,0.48600295865937854
+35,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.5218461473120694
+35,Setup2,8,IQ Test,10,1,0,Baixa carga cognitiva,0.4931638028430891
+35,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.5298351832321538
+35,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.5465697968369694
+35,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.583336698025339
+35,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.5410797365021948
+35,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.5419070002425443
+35,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.5628468867688403
+35,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.5513859417475401
+35,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.5415016357140465
+36,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.6751750126994287
+36,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.5850587389624639
+36,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.6241925133980626
+36,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.6897053180489334
+36,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.6761566921968124
+36,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.008991707168208532
+36,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.01635156136691756
+36,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5441494820414409
+36,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.31930422491165067
+36,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.760969595305879
+36,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.7097463526122023
+36,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.3804068950608208
+36,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.7760924936019983
+36,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.7507065465258901
+36,Setup2,8,IQ Test,2,1,0,Baixa carga cognitiva,0.36476788101655405
+36,Setup2,8,IQ Test,3,1,0,Baixa carga cognitiva,0.3405065061385251
+36,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.5948638252764672
+36,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.42598022234168303
+36,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.6200380286560774
+36,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.5772800485497692
+36,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.6900257187359906
+36,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.747126034115765
+36,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.7160316273093701
+36,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.3555770669387746
+36,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.35245980729734
+36,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.827226884139817
+37,Setup2,1,Baseline,2,0,0,Baixa carga cognitiva,0.2034265059655327
+37,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.3325814844834378
+37,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.43953464943336445
+37,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.2930501333094434
+37,Setup2,2,Math Test,1,1,0,Baixa carga cognitiva,0.40668684449092746
+37,Setup2,2,Math Test,2,1,0,Baixa carga cognitiva,0.37344920308908464
+37,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.2281171448014791
+37,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.3897987980057924
+37,Setup2,2,Math Test,8,1,0,Baixa carga cognitiva,0.4661074607313655
+37,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.3663017160120769
+37,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.3986991669226813
+37,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.2112481521883834
+37,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.3449919551440127
+37,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.37480989451917024
+37,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.4980955496645937
+37,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.5138673875499906
+37,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.5515375819690254
+37,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.508334343522845
+37,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.44917394705864633
+37,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.4642356727318095
+37,Setup2,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.3874266244439409
+37,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.4133536670175809
+37,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.46019815756408317
+37,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.37304281978976
+37,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.4169262252935391
+37,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.2729110856556684
+38,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.4923288875251659
+38,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.6523552037001005
+38,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.46558289532598934
+38,Setup2,18,Neutral,0,0,1,Alta carga cognitiva,0.5124193562112394
+38,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.3914610431987741
+38,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.6121697197125839
+38,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.7387280209073317
+38,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.7305313940554284
+38,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.739003148650358
+38,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.7202840639579876
+38,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.716650696527993
+38,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.7076161924456484
+38,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.7134934571987628
+38,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.7138028167796577
+38,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.7199646342387368
+38,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.7112941885269662
+38,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.6911205388693387
+38,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.7089597473669889
+38,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.7430005628017861
+38,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.7169480476370296
+38,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.7073578424576502
+38,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.6685095992343717
+38,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.5836496387213729
+38,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.7185261003302906
+38,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.699182945689278
+38,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.6520739493665586
+38,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.6737382477541939
+38,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.7243581433742492
+38,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.6066295328632503
+38,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.6136984018070069
+38,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.6764056584927197
+39,Setup2,1,Baseline,0,0,0,Baixa carga cognitiva,0.23471224458026252
+39,Setup2,1,Baseline,1,0,0,Baixa carga cognitiva,0.3333590460954863
+39,Setup2,1,Baseline,2,0,0,Baixa carga cognitiva,0.4793844350581262
+39,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.25151136975968474
+39,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.5815542526405315
+39,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.4674217681462435
+39,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.5065848680138678
+39,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.6059430416414124
+39,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.59359357213075
+39,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.5584552488016383
+39,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.5454058130587823
+39,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.5228925581428169
+39,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.6200529989005232
+39,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.6341278096591773
+39,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.517345947884401
+39,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.46299126423482895
+39,Setup2,23,Neutral,0,0,1,Alta carga cognitiva,0.5900260841818655
+39,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.44827484899011244
+39,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.5128686129621387
+39,Setup2,5,Stroop Test,2,1,0,Baixa carga cognitiva,0.42255587090265867
+39,Setup2,5,Stroop Test,3,1,0,Baixa carga cognitiva,0.4330326142536269
+39,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.6194558804554275
+39,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5764644789744423
+39,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.6708652694841459
+39,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.6348751372424103
+39,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.35437653988286344
+39,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.42062403233989604
+39,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.5934225914616144
+39,Setup2,8,IQ Test,8,1,0,Baixa carga cognitiva,0.45341666049887297
+39,Setup2,8,IQ Test,9,1,0,Baixa carga cognitiva,0.41676326455623275
+39,Setup2,8,IQ Test,10,1,0,Baixa carga cognitiva,0.38443401253772475
+39,Setup2,8,IQ Test,11,1,0,Baixa carga cognitiva,0.452943889636534
+39,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.5370085073525946
+39,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.6473977698637137
+39,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.6951236231571052
+39,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.7493038918025027
+39,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.7375163160843873
+39,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.5988481960060854
+39,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.5861242297288546
+40,Setup2,1,Baseline,0,0,0,Baixa carga cognitiva,0.4000023611199583
+40,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.45504470186059237
+40,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.33380235140075404
+40,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.3860771962282998
+40,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.5700185637841266
+40,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.5335942615526236
+40,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.5461107600166668
+40,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.5742643525846273
+40,Setup2,2,Math Test,4,1,0,Baixa carga cognitiva,0.36480091172179435
+40,Setup2,2,Math Test,5,1,0,Baixa carga cognitiva,0.3936942013950181
+40,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.5540642551441836
+40,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.42765740442130645
+40,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.46325608638125937
+40,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.30162252530541667
+40,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.675924108897483
+40,Setup2,5,Stroop Test,1,1,0,Baixa carga cognitiva,0.35630566296181654
+40,Setup2,5,Stroop Test,2,1,0,Baixa carga cognitiva,0.46871626792812204
+40,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.530053653920076
+40,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.5714416218188013
+40,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.3420076814648911
+40,Setup2,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.3477481142692548
+40,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.39456136789002205
+40,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.4107801534391897
+40,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.4263645198578995
+40,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.47507636331423236
+40,Setup2,8,IQ Test,1,1,0,Baixa carga cognitiva,0.3964189764049574
+40,Setup2,8,IQ Test,2,1,0,Baixa carga cognitiva,0.3186309023864073
+40,Setup2,8,IQ Test,3,1,0,Baixa carga cognitiva,0.37183293436803905
+40,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.49175925987785446
+40,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.4227486951826005
+40,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.21718810834230068
+40,Setup2,8,IQ Test,7,1,0,Baixa carga cognitiva,0.2613192467746327
+40,Setup2,8,IQ Test,8,1,0,Baixa carga cognitiva,0.4864572626470364
+40,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.5155925098405549
+40,Setup2,8,IQ Test,10,1,0,Baixa carga cognitiva,0.3831716405889918
+40,Setup2,8,IQ Test,11,1,0,Baixa carga cognitiva,0.3907912538540433
+40,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.5252756737367139
+40,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.4574138871841738
+40,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.454532152459176
+40,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.5144434891099943
+40,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.5125469147871426
+40,Setup2,8,IQ Test,17,1,0,Baixa carga cognitiva,0.4412155691812204
+40,Setup2,8,IQ Test,18,1,0,Baixa carga cognitiva,0.370907603482255
+42,Setup2,1,Baseline,0,0,0,Baixa carga cognitiva,0.4091200928022605
+42,Setup2,1,Baseline,1,0,0,Baixa carga cognitiva,0.4308687126899246
+42,Setup2,1,Baseline,2,0,0,Baixa carga cognitiva,0.24030553669626492
+42,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.21548804255196283
+42,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.45687901587614393
+42,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.2723667197152373
+42,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.38546088081054586
+42,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.294703836654955
+42,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.41012221502960355
+42,Setup2,2,Math Test,1,1,0,Baixa carga cognitiva,0.48296760529729377
+42,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.5094152052976958
+42,Setup2,2,Math Test,3,1,0,Baixa carga cognitiva,0.47035928870174326
+42,Setup2,2,Math Test,4,1,0,Baixa carga cognitiva,0.4298284808914948
+42,Setup2,2,Math Test,5,1,0,Baixa carga cognitiva,0.3796089507547566
+42,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.32035238407621236
+42,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.33007722314853366
+42,Setup2,2,Math Test,8,1,0,Baixa carga cognitiva,0.2673178250429544
+42,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.265280330357963
+42,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.3244291650252395
+42,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.3677283707497447
+42,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.3543284004393787
+42,Setup2,5,Stroop Test,1,1,0,Baixa carga cognitiva,0.39753007990483424
+42,Setup2,5,Stroop Test,2,1,0,Baixa carga cognitiva,0.3322861463169495
+42,Setup2,5,Stroop Test,3,1,0,Baixa carga cognitiva,0.23555875409478028
+42,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.2942549023099465
+42,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.284435051273798
+42,Setup2,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.35679166646751004
+42,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.44121248927552137
+42,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.4512517643253984
+42,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.27178619020638434
+42,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.24998576180028828
+42,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.39799513853350477
+42,Setup2,8,IQ Test,2,1,0,Baixa carga cognitiva,0.3085176501528338
+42,Setup2,8,IQ Test,3,1,0,Baixa carga cognitiva,0.3806562606593958
+42,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.4103945483159333
+42,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.4205951894674709
+42,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.3704577352105384
+42,Setup2,8,IQ Test,9,1,0,Baixa carga cognitiva,0.40500036842131115
+42,Setup2,8,IQ Test,10,1,0,Baixa carga cognitiva,0.372300082423953
+42,Setup2,8,IQ Test,11,1,0,Baixa carga cognitiva,0.37725320621832203
+42,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.3295029870782439
+42,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.3484969090937155
+42,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.4235700241609671
+42,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.3998444677117717
+42,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.32868400519596236
+42,Setup2,8,IQ Test,17,1,0,Baixa carga cognitiva,0.46545802046473655
+42,Setup2,8,IQ Test,18,1,0,Baixa carga cognitiva,0.4689538857408527
+43,Setup2,1,Baseline,0,0,0,Baixa carga cognitiva,0.4740976540480434
+43,Setup2,1,Baseline,1,0,1,Alta carga cognitiva,0.650817110531599
+43,Setup2,1,Baseline,2,0,1,Alta carga cognitiva,0.5723609048966418
+43,Setup2,10,Neutral,0,0,1,Alta carga cognitiva,0.5743376576721294
+43,Setup2,12,Neutral,0,0,1,Alta carga cognitiva,0.5154973265935133
+43,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.4998836620769609
+43,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.5565279149679792
+43,Setup2,18,Neutral,0,0,1,Alta carga cognitiva,0.5122457176907581
+43,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.49463662112669105
+43,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.530251715728104
+43,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.5466268242351985
+43,Setup2,2,Math Test,3,1,0,Baixa carga cognitiva,0.4968195453055232
+43,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.518298029653998
+43,Setup2,2,Math Test,5,1,0,Baixa carga cognitiva,0.45400519213674423
+43,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.4290461713715819
+43,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.3555880830558906
+43,Setup2,2,Math Test,8,1,0,Baixa carga cognitiva,0.383207854501222
+43,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.45087744935092405
+43,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.4724632670017328
+43,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.5544470671768635
+43,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.5089293139744121
+43,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.4736778624039262
+43,Setup2,5,Stroop Test,1,1,0,Baixa carga cognitiva,0.38509249591057537
+43,Setup2,5,Stroop Test,2,1,0,Baixa carga cognitiva,0.4042707838047048
+43,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5895577209709065
+43,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.40685750911045493
+43,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.46690774684604763
+43,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.5283499317140918
+43,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.44931233879707044
+43,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.4759068755971042
+43,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.6061954731581043
+43,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5889630878561403
+43,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.4812653962265432
+43,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.47992792468228207
+43,Setup2,8,IQ Test,1,1,0,Baixa carga cognitiva,0.45849793912888953
+43,Setup2,8,IQ Test,2,1,0,Baixa carga cognitiva,0.49295686482038437
+43,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.561956120970848
+43,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.5333838392938834
+43,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.4212714807961171
+43,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.3961899210944658
+43,Setup2,8,IQ Test,7,1,0,Baixa carga cognitiva,0.47382921652332616
+43,Setup2,8,IQ Test,8,1,0,Baixa carga cognitiva,0.489390088988211
+43,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.5635126289880225
+43,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.5801311552454841
+43,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.625863040198406
+43,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.4965317693726092
+43,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.5527044856436749
+43,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.5667523779211204
+43,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.4065895684017718
+43,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.326373953704337
+43,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.5098252947248804
+43,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.5207294929309129
+44,Setup2,1,Baseline,0,0,1,Alta carga cognitiva,0.5874380274746398
+44,Setup2,1,Baseline,1,0,1,Alta carga cognitiva,0.6088791686076801
+44,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.5625321167615718
+44,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.7050674124788878
+44,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.7190854673089594
+44,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.6771509246257817
+44,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.5621390807156298
+44,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.552203649372959
+44,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.6058830147928217
+44,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.4818181969478224
+44,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.31928205864685716
+45,Setup2,1,Baseline,0,0,0,Baixa carga cognitiva,0.3063781011480429
+45,Setup2,1,Baseline,1,0,0,Baixa carga cognitiva,0.33315987237661027
+45,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.3477760427034684
+45,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.3918967472917054
+45,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.22914608453059432
+45,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.32791475634687006
+45,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.459145951944078
+45,Setup2,2,Math Test,1,1,0,Baixa carga cognitiva,0.4496823134246026
+45,Setup2,2,Math Test,2,1,0,Baixa carga cognitiva,0.35492104741964403
+45,Setup2,2,Math Test,3,1,0,Baixa carga cognitiva,0.28914749792499045
+45,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.5156992889501347
+45,Setup2,2,Math Test,5,1,0,Baixa carga cognitiva,0.442444351693979
+45,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.412594406772533
+45,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.37715509619265936
+45,Setup2,2,Math Test,8,1,0,Baixa carga cognitiva,0.3653909473179687
+45,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.4847205780745958
+45,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.2911850749024915
+45,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.14924129898968458
+45,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.39014788555905167
+45,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.4103844787144798
+45,Setup2,5,Stroop Test,1,1,0,Baixa carga cognitiva,0.4019707857536582
+45,Setup2,5,Stroop Test,2,1,0,Baixa carga cognitiva,0.4031475932885071
+45,Setup2,5,Stroop Test,3,1,0,Baixa carga cognitiva,0.3781869437091812
+45,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.30352164027986356
+45,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.2581069076055272
+45,Setup2,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.4326175721361427
+45,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.5029812310043233
+45,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.3538308503282153
+45,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.36589303989429683
+45,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5281102633523417
+45,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.38931644634140045
+45,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.4315288162413233
+45,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.5187176579186211
+45,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.5394973265023589
+45,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.5285703569713699
+45,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.49637077278990344
+45,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.4521966729404437
+45,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.4858330926798935
+45,Setup2,8,IQ Test,7,1,0,Baixa carga cognitiva,0.45610410840586696
+45,Setup2,8,IQ Test,8,1,0,Baixa carga cognitiva,0.47123968461054827
+45,Setup2,8,IQ Test,9,1,0,Baixa carga cognitiva,0.28377171033987814
+45,Setup2,8,IQ Test,10,1,0,Baixa carga cognitiva,0.29256967089676855
+45,Setup2,8,IQ Test,11,1,0,Baixa carga cognitiva,0.28311537219343164
+45,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.256509417769206
+45,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.4065180790486888
+45,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.42062105071499695
+45,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.3744867220457835
+45,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.2475117140773881
+45,Setup2,8,IQ Test,17,1,0,Baixa carga cognitiva,0.17144538331861406
+45,Setup2,8,IQ Test,18,1,0,Baixa carga cognitiva,0.23007951037005522
+47,Setup2,1,Baseline,2,0,1,Alta carga cognitiva,0.5800890213100084
+47,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.2563416048489862
+47,Setup2,12,Neutral,0,0,1,Alta carga cognitiva,0.5279665172376767
+47,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.33579668150979675
+47,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.5805323705387033
+47,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.48677692358383234
+47,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.4777719962386128
+47,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.5869671436804589
+47,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.5065066485570932
+47,Setup2,2,Math Test,3,1,0,Baixa carga cognitiva,0.41898315012590287
+47,Setup2,2,Math Test,4,1,0,Baixa carga cognitiva,0.4968311951104709
+47,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.5582710463139758
+47,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.5584715101941796
+47,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.5512915596029015
+47,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.5675198653112208
+47,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.3963983359348637
+47,Setup2,23,Neutral,0,0,1,Alta carga cognitiva,0.5498300969167789
+47,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.4763296056600966
+47,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.41091886605720895
+47,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.2969908310443774
+47,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.47372994627181636
+47,Setup2,5,Stroop Test,1,1,0,Baixa carga cognitiva,0.4778347033193657
+47,Setup2,5,Stroop Test,2,1,0,Baixa carga cognitiva,0.45881437166859695
+47,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5368848760594819
+47,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.5446375176151064
+47,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.5775745533155331
+47,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.61079374969958
+47,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.6379781751402209
+47,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.622083829052242
+47,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.5486130430385318
+47,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5384809548588942
+47,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.44607721291384655
+47,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.4062112127365031
+47,Setup2,8,IQ Test,1,1,0,Baixa carga cognitiva,0.23986283432940558
+47,Setup2,8,IQ Test,2,1,0,Baixa carga cognitiva,0.28010626017109386
+47,Setup2,8,IQ Test,3,1,0,Baixa carga cognitiva,0.39042847580695617
+47,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.4885818284307472
+47,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.5678470574132274
+47,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.48410081440042296
+47,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.5106786354481148
+47,Setup2,8,IQ Test,8,1,0,Baixa carga cognitiva,0.49966415628812566
+47,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.536398341282238
+47,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.5565333476040188
+47,Setup2,8,IQ Test,11,1,0,Baixa carga cognitiva,0.4622620487912939
+47,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.44145455251126753
+47,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.5607072949759775
+47,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.6318108169501149
+47,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.642715713408741
+47,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.6218740311562533
+47,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.504342010617951
+47,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.6049519456961039
+48,Setup2,1,Baseline,1,0,1,Alta carga cognitiva,0.5032345666603383
+48,Setup2,1,Baseline,2,0,1,Alta carga cognitiva,0.5795394082347557
+48,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.4622331196308781
+48,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.3311903914420461
+48,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.4702250714495568
+48,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.5372259501148539
+48,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.4439396902611947
+48,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.5860601937591302
+48,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.7611508747395734
+48,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.750662395150725
+48,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.7633277093971217
+48,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.6645849918500292
+48,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.6222530333795168
+48,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.6837644163432968
+48,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.606111155590023
+48,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.6247127285917343
+48,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.6549260559374894
+48,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.42800298353627986
+48,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.48577049601166455
+48,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.5178780609513597
+48,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.42703915121367475
+48,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.5369887331636926
+48,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.587195707946308
+48,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6174940204542068
+48,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.5906527581803495
+48,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.5730296737874544
+48,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.5672789303770478
+48,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.5742990546883067
+48,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5743546490377585
+48,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.571900602486488
+48,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.6536577020522165
+48,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.4236615758836969
+48,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.7140089890904929
+48,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.7012620209961756
+48,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.7122447884519789
+48,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.6727372007949036
+48,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.621420014457751
+48,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.6440357280520825
+48,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.6896294072042998
+48,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.6702717271428235
+48,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.6309894173460081
+48,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.5625577652890505
+48,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.6792447042228786
+48,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.6492234075332859
+48,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.5294691655491642
+48,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.4450229634211568
+48,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.6199876692539461
+48,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.7459442650479244
+48,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.582341852522659
+49,Setup2,1,Baseline,0,0,1,Alta carga cognitiva,0.5438801319482486
+49,Setup2,1,Baseline,1,0,0,Baixa carga cognitiva,0.43919174497439034
+49,Setup2,1,Baseline,2,0,0,Baixa carga cognitiva,0.4019104343659864
+49,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.4972214765673867
+49,Setup2,12,Neutral,0,0,1,Alta carga cognitiva,0.6380764363656553
+49,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.47244329462009205
+49,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.5156814136413843
+49,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.46846553733085555
+49,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.559860160530198
+49,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.5067437009729296
+49,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.5443449025084848
+49,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.6903295174456721
+49,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.6264854060089864
+49,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.6148338137147382
+49,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.6868572005876477
+49,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.6312957508214124
+49,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.591119758396249
+49,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.6349157303541404
+49,Setup2,23,Neutral,0,0,1,Alta carga cognitiva,0.574974389360314
+49,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.6166767430140787
+49,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.6681612110628804
+49,Setup2,4,Neutral,0,0,1,Alta carga cognitiva,0.5546396750334455
+49,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.656560480418734
+49,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6459012465433919
+49,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6650945674717769
+49,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6555050301091412
+49,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.6520673815390593
+49,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.5461918877356288
+49,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.5668584630995914
+49,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.6389603055706109
+49,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.528563698094647
+49,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.5521286234856445
+49,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.6955825867091899
+49,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.34433760442130756
+49,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.699300437580133
+49,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.6871560226625435
+49,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.7434756630447699
+49,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.7342449873576284
+49,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.7308649510801072
+49,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.6855741792462471
+49,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.6427454460585345
+49,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.7090633851809532
+49,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.6169647351094135
+49,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.5673301155262147
+49,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.6395967707061331
+49,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.6422751460288002
+49,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.5982073704223383
+49,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.6555392715560834
+49,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.6674243969768161
+49,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.5977437774574054
+49,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.6293513784373287
+49,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.702893775915665
+49,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.6644929955801516
+50,Setup2,1,Baseline,2,0,0,Baixa carga cognitiva,0.16966244702753305
+50,Setup2,12,Neutral,0,0,1,Alta carga cognitiva,0.5030668540115327
+50,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.3381678326184636
+50,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.16910749775297343
+50,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.34535947977448495
+50,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.55876585348014
+50,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.6937430009602846
+50,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.6598662250143172
+50,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.6426796816015581
+50,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.5494935030955443
+50,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.5674212503493236
+50,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.5717314496768987
+50,Setup2,2,Math Test,8,1,0,Baixa carga cognitiva,0.4823746763017297
+50,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.3027262016463394
+50,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.33016218812976145
+50,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.40398373638175483
+50,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.4122940730963435
+50,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.3693596557778757
+50,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.5451584858331588
+50,Setup2,5,Stroop Test,1,1,0,Baixa carga cognitiva,0.4367501657350739
+50,Setup2,5,Stroop Test,2,1,0,Baixa carga cognitiva,0.3528387787402068
+50,Setup2,5,Stroop Test,3,1,0,Baixa carga cognitiva,0.21585135064230887
+50,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.3728695323221948
+50,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.37174725308735485
+50,Setup2,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.3609214493953886
+50,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.33092886250965015
+50,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.28945896538350296
+50,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.24491952265174577
+50,Setup2,8,IQ Test,1,1,0,Baixa carga cognitiva,0.3888050767591776
+50,Setup2,8,IQ Test,2,1,0,Baixa carga cognitiva,0.47905157389558684
+50,Setup2,8,IQ Test,3,1,0,Baixa carga cognitiva,0.35690697421658435
+50,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.26053096411419296
+50,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.5538218753189508
+50,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.5459381426674147
+50,Setup2,8,IQ Test,7,1,0,Baixa carga cognitiva,0.4734180436558055
+50,Setup2,8,IQ Test,8,1,0,Baixa carga cognitiva,0.44208370074697806
+50,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.5054357275085423
+50,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.5105743351479238
+50,Setup2,8,IQ Test,11,1,0,Baixa carga cognitiva,0.42093627166655007
+50,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.3415136971408448
+50,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.500249735179932
+50,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.5515881738984888
+50,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.6033343051629317
+50,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.47965207044402147
+50,Setup2,8,IQ Test,17,1,0,Baixa carga cognitiva,0.47945720992293156
+50,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.5113711825053396
+51,Setup2,1,Baseline,1,0,1,Alta carga cognitiva,0.5172606198089544
+51,Setup2,1,Baseline,2,0,1,Alta carga cognitiva,0.5966117442506526
+51,Setup2,12,Neutral,0,0,1,Alta carga cognitiva,0.6652857889803309
+51,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.5809574996235847
+51,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.4375640076376012
+51,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.4368125239896573
+51,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.3455486529494814
+51,Setup2,2,Math Test,1,1,0,Baixa carga cognitiva,0.3762447452354543
+51,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.5864828595979303
+51,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.60100689016943
+51,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.5931714227523954
+51,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.5861953207131176
+51,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.560054078467547
+51,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.482061599488456
+51,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.5509213100015982
+51,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.49705384263040875
+51,Setup2,23,Neutral,0,0,1,Alta carga cognitiva,0.6110485104233553
+51,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.30510248226918973
+51,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.4957999596531866
+51,Setup2,4,Neutral,0,0,1,Alta carga cognitiva,0.5628180632783978
+51,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.543578911596339
+51,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.5663693220472927
+51,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.5769966925658886
+51,Setup2,5,Stroop Test,3,1,0,Baixa carga cognitiva,0.4829500973368244
+51,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.46070093056306444
+51,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.573612812900286
+51,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.5594774098426838
+51,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.5685437222449902
+51,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.44426148065599613
+51,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.46385353890778924
+51,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.6302835679428904
+51,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.5159926968567253
+51,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.5850475019195917
+51,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.44731762938362024
+51,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.3947536343843515
+51,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.5731203092465851
+51,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.5642969617510333
+51,Setup2,8,IQ Test,9,1,0,Baixa carga cognitiva,0.4098298385887851
+51,Setup2,8,IQ Test,10,1,0,Baixa carga cognitiva,0.47356359524916236
+51,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.5584856400023415
+51,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.5250148438445669
+51,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.5173042670495225
+51,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.5437132989185958
+51,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.6319172877615337
+51,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.6570055659773675
+51,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.6043445870910981
+51,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.5496559030591333
+52,Setup2,1,Baseline,1,0,1,Alta carga cognitiva,0.7179449140400846
+52,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.3568659448031756
+52,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.6577906049480178
+52,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.6408406814590597
+52,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.3570397964358535
+52,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.5570618107766387
+52,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.8245288622267846
+52,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.7822579273580187
+52,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.7426449966956571
+52,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.7742275058990605
+52,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.7758437604040134
+52,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.8211475091036775
+52,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.7180902671498618
+52,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.6782255079587417
+52,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.738224436873463
+52,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.5971581591563093
+52,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.5991638281997149
+52,Setup2,4,Neutral,0,0,1,Alta carga cognitiva,0.657157111565152
+52,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.6458083615547567
+52,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.641453145419729
+52,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6389129901313857
+52,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6409446898043133
+52,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.5933403373172397
+52,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.7423351246207662
+52,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.7889632576062997
+52,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.6885708210889137
+52,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.7164317115263512
+52,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.7776446038210284
+52,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.7077522097782337
+52,Setup2,7,Neutral,0,0,1,Alta carga cognitiva,0.6978325597803965
+52,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.7657266930926683
+52,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.724796218116533
+52,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.7616837584867627
+52,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.7490920032346665
+52,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.7184018128134835
+52,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.7410027997687402
+52,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.786615696775536
+52,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.7059869245974403
+52,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.7155124793842071
+52,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.7884125378923004
+52,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.7574352390038488
+52,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.7456970499354622
+52,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.6806884695271715
+52,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.65374990241285
+52,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.5955640560555654
+53,Setup2,1,Baseline,1,0,1,Alta carga cognitiva,0.5034480284593131
+53,Setup2,1,Baseline,2,0,1,Alta carga cognitiva,0.5215471151711197
+53,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.28908594209352173
+53,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.3695854815372296
+53,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.5299623074676069
+53,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.5419281789952491
+53,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.22880521015045666
+53,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.3512608107103919
+53,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.579388029541689
+53,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.5502873037361407
+53,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.6010230776483787
+53,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.6160689120470545
+53,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.5773034643719758
+53,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.6018629325599604
+53,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.5956366639728062
+53,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.5303424246340666
+53,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.5654972842402752
+53,Setup2,23,Neutral,0,0,1,Alta carga cognitiva,0.5089203073321318
+53,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.6410455253348581
+53,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.523422479212718
+53,Setup2,4,Neutral,0,0,1,Alta carga cognitiva,0.5216538467172845
+53,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.6215806258770971
+53,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6406120885057573
+53,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6180262415268285
+53,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6131548311163106
+53,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.6035859812368394
+53,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.6306986268999275
+53,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.6942424904161585
+53,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.6966976794819466
+53,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.6464086940478699
+53,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.5702440154135556
+53,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5182679750674885
+53,Setup2,7,Neutral,0,0,1,Alta carga cognitiva,0.5186466307737871
+53,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.5631854364251613
+53,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.6026740207342856
+53,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.6606379518772069
+53,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.6636715822677898
+53,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.6949276029880246
+53,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.7068547269327524
+53,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.6348808453263249
+53,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.5919884373175427
+53,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.6609425634286608
+53,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.577737937452239
+53,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.5666415985365557
+53,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.5483424754772361
+53,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.5894840384576432
+53,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.6493875578959273
+53,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.6023098927657018
+53,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.5930997037483218
+53,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.614074418836308
+53,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.5982918709973897
+53,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.5420107413356433
+54,Setup2,1,Baseline,0,0,0,Baixa carga cognitiva,0.3782201363671191
+54,Setup2,12,Neutral,0,0,1,Alta carga cognitiva,0.5551242657653664
+54,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.45809205588309304
+54,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.46867293323683135
+54,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.48512637652426543
+54,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.5930444771356687
+54,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.590758916063463
+54,Setup2,2,Math Test,2,1,0,Baixa carga cognitiva,0.47730504426479015
+54,Setup2,2,Math Test,3,1,0,Baixa carga cognitiva,0.4674373241158814
+54,Setup2,2,Math Test,4,1,0,Baixa carga cognitiva,0.45795844785490025
+54,Setup2,2,Math Test,5,1,0,Baixa carga cognitiva,0.4142622789852382
+54,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.5001895304736351
+54,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.4638927739599129
+54,Setup2,2,Math Test,8,1,0,Baixa carga cognitiva,0.42022319298646754
+54,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.3610796280317231
+54,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.45304033665278554
+54,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.5187792801600238
+54,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.5325164376491989
+54,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.48880370573591364
+54,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.5053915946974011
+54,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.5113381669956916
+54,Setup2,5,Stroop Test,3,1,0,Baixa carga cognitiva,0.49267346144345336
+54,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.45244764886715616
+54,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.42363328220605295
+54,Setup2,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.4762216151008873
+54,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.5168107049915033
+54,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.48589521455830226
+54,Setup2,5,Stroop Test,9,1,0,Baixa carga cognitiva,0.4521964378132403
+54,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.47647231051403593
+54,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.3735927926590318
+54,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.45231498270041703
+54,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.5073877304035715
+54,Setup2,8,IQ Test,2,1,0,Baixa carga cognitiva,0.470963322501409
+54,Setup2,8,IQ Test,3,1,0,Baixa carga cognitiva,0.1764541572933774
+54,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.31122392411484323
+54,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.5075233777241356
+54,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.3764511671907748
+54,Setup2,8,IQ Test,7,1,0,Baixa carga cognitiva,0.41107443618125616
+54,Setup2,8,IQ Test,8,1,0,Baixa carga cognitiva,0.45811097868367634
+54,Setup2,8,IQ Test,9,1,0,Baixa carga cognitiva,0.3508946940567763
+54,Setup2,8,IQ Test,10,1,0,Baixa carga cognitiva,0.40383652931749725
+54,Setup2,8,IQ Test,11,1,0,Baixa carga cognitiva,0.40580082526213673
+54,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.4036914354516482
+54,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.4657853737521509
+54,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.40683364698453073
+54,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.5273891625352934
+54,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.5147834132848739
+55,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.5471946041059063
+55,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.45383197690707233
+55,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.25689036922354835
+55,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.5605739637079263
+55,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.5776249851546905
+55,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.5800356228957444
+55,Setup2,2,Math Test,6,1,0,Baixa carga cognitiva,0.3293698842532298
+55,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.35897630167574074
+55,Setup2,2,Math Test,8,1,0,Baixa carga cognitiva,0.3202046290940143
+55,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.2646213988172352
+55,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.37759546862852783
+55,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.4936084138372152
+55,Setup2,4,Neutral,0,0,0,Baixa carga cognitiva,0.2822480771788963
+55,Setup2,8,IQ Test,0,1,0,Baixa carga cognitiva,0.21476013610827469
+55,Setup2,8,IQ Test,3,1,0,Baixa carga cognitiva,0.27422958751513704
+55,Setup2,8,IQ Test,4,1,0,Baixa carga cognitiva,0.4116511378930031
+55,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.3474688862748265
+55,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.5221177865029545
+55,Setup2,8,IQ Test,7,1,0,Baixa carga cognitiva,0.4495482455657492
+55,Setup2,8,IQ Test,8,1,0,Baixa carga cognitiva,0.42395333815430886
+55,Setup2,8,IQ Test,9,1,0,Baixa carga cognitiva,0.24370636391013278
+55,Setup2,8,IQ Test,10,1,0,Baixa carga cognitiva,0.2965536347134522
+55,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.5498157456608269
+55,Setup2,8,IQ Test,12,1,0,Baixa carga cognitiva,0.463424187759837
+55,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.2780260715500192
+55,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.12377882186429486
+55,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.22263334297765341
+55,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.4511374968480523
+55,Setup2,8,IQ Test,17,1,0,Baixa carga cognitiva,0.4501942136333067
+55,Setup2,8,IQ Test,18,1,0,Baixa carga cognitiva,0.3938116030505755
+56,Setup2,1,Baseline,1,0,1,Alta carga cognitiva,0.5999522963491792
+56,Setup2,1,Baseline,2,0,1,Alta carga cognitiva,0.6268268925029653
+56,Setup2,10,Neutral,0,0,1,Alta carga cognitiva,0.665749305028265
+56,Setup2,12,Neutral,0,0,1,Alta carga cognitiva,0.6752959408871911
+56,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.6581732589542886
+56,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.5376965262249802
+56,Setup2,18,Neutral,0,0,1,Alta carga cognitiva,0.580334196831059
+56,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.6855601911873404
+56,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.7163700355329757
+56,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.6311678140396525
+56,Setup2,23,Neutral,0,0,1,Alta carga cognitiva,0.6494356274298071
+56,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.6973901652030877
+56,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.53818114653784
+56,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5965351316821327
+56,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.7306685633490652
+56,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.713248010819339
+56,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.6944476007490491
+56,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.6539060265078537
+56,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5988102001882162
+56,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.5871761606593692
+56,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.498532689483429
+56,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.5702896864392903
+56,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.7337635177662578
+56,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.7330486610743522
+56,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.7148971989463254
+56,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.6871302857279271
+56,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.5477830519046909
+56,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.5540462334847492
+56,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.6896914714281356
+56,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.7181916806724585
+56,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.6564542158115656
+56,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.5964703314786889
+56,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.6970175161878983
+56,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.7190865148771777
+56,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.7016520252292574
+56,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.7005902769115384
+57,Setup2,1,Baseline,0,0,0,Baixa carga cognitiva,0.17482841861923745
+57,Setup2,1,Baseline,1,0,0,Baixa carga cognitiva,0.36725885661147917
+57,Setup2,1,Baseline,2,0,1,Alta carga cognitiva,0.5264723867909773
+57,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.43991398277390237
+57,Setup2,12,Neutral,0,0,1,Alta carga cognitiva,0.5001819364058523
+57,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.28883753398547146
+57,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.29595708993504316
+57,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.4269219413086414
+57,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.5330106201166657
+57,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.5415301555766446
+57,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.6484826863651321
+57,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.5564089236629353
+57,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.5314303159660355
+57,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.5295753063688007
+57,Setup2,2,Math Test,7,1,0,Baixa carga cognitiva,0.43365435769702526
+57,Setup2,2,Math Test,8,1,0,Baixa carga cognitiva,0.40910474351090415
+57,Setup2,2,Math Test,9,1,0,Baixa carga cognitiva,0.4100418474802988
+57,Setup2,33,Neutral,0,0,1,Alta carga cognitiva,0.548419112217139
+57,Setup2,5,Stroop Test,0,1,0,Baixa carga cognitiva,0.3987791205824064
+57,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.5350022636420761
+57,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.5202239777880704
+57,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.5685999274365476
+57,Setup2,5,Stroop Test,4,1,0,Baixa carga cognitiva,0.3516772104992228
+57,Setup2,5,Stroop Test,5,1,0,Baixa carga cognitiva,0.47319446758857825
+57,Setup2,5,Stroop Test,6,1,0,Baixa carga cognitiva,0.4894147949854371
+57,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.4499994052944957
+57,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5650965083709714
+57,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.528380594651961
+57,Setup2,5,Stroop Test,10,1,0,Baixa carga cognitiva,0.4913411972591263
+57,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.27544370969234244
+57,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.5267079079968676
+57,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.6176608957431172
+57,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.5866310787678763
+57,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.577372800894292
+57,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.555959197530204
+57,Setup2,8,IQ Test,5,1,0,Baixa carga cognitiva,0.456536247846485
+57,Setup2,8,IQ Test,6,1,0,Baixa carga cognitiva,0.3504163978969737
+57,Setup2,8,IQ Test,13,1,0,Baixa carga cognitiva,0.27389123378353797
+57,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.27494170347359204
+57,Setup2,8,IQ Test,17,1,0,Baixa carga cognitiva,0.41164683717859113
+57,Setup2,8,IQ Test,18,1,0,Baixa carga cognitiva,0.376619851300197
+58,Setup2,1,Baseline,1,0,1,Alta carga cognitiva,0.5398337236846941
+58,Setup2,1,Baseline,2,0,0,Baixa carga cognitiva,0.4733962122709154
+58,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.5703584008233376
+58,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.41103661158916127
+58,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.3840604886767877
+58,Setup2,2,Math Test,1,1,0,Baixa carga cognitiva,0.4873907986307728
+58,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.6568877828130992
+58,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.6533229576204791
+58,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.6523421316697611
+58,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.6508727944380198
+58,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.6885763386508491
+58,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.6887374279262697
+58,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.6525561169981864
+58,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.6306677015868715
+58,Setup2,23,Neutral,0,0,1,Alta carga cognitiva,0.5845761146294679
+58,Setup2,4,Neutral,0,0,1,Alta carga cognitiva,0.6812353111896555
+58,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.6396572784062121
+58,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.5959308267430709
+58,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6165563208766942
+58,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6169150896632175
+58,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.55362127493183
+58,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.5834893039596893
+58,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.5784482764598622
+58,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.5722427795269729
+58,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.5705128118525664
+58,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.5941557493548068
+58,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.5938394703399031
+58,Setup2,7,Neutral,0,0,1,Alta carga cognitiva,0.5246402830272922
+58,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.6477991921369494
+58,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.653892044741335
+58,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.6724953571799673
+58,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.7005036462445021
+58,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.7314254977268813
+58,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.6472460786810098
+58,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.6219298951772074
+58,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.6393256230532992
+58,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.6414556295399017
+58,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.6366552945572956
+58,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.6544525098716191
+58,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.6464391584148917
+58,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.6300633750220607
+58,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.5750213517770265
+58,Setup2,8,IQ Test,14,1,0,Baixa carga cognitiva,0.4781835116296644
+58,Setup2,8,IQ Test,15,1,0,Baixa carga cognitiva,0.4978179051415909
+58,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.5571187832534223
+58,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.6628439961195832
+58,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.5989852089342035
+59,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.35075666460635013
+59,Setup2,12,Neutral,0,0,1,Alta carga cognitiva,0.5070009232971828
+59,Setup2,14,Neutral,0,0,1,Alta carga cognitiva,0.5489997083809319
+59,Setup2,16,Neutral,0,0,1,Alta carga cognitiva,0.546867274916218
+59,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.33927113151608296
+59,Setup2,2,Math Test,0,1,0,Baixa carga cognitiva,0.48100588207057143
+59,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.6906613122801523
+59,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.669298909368467
+59,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.7113155378104827
+59,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.693169012089447
+59,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.7471823689955802
+59,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.7480967546013714
+59,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.720148355731185
+59,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.6600184423614182
+59,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.5597650475966506
+59,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.35956829136783924
+59,Setup2,28,Neutral,0,0,1,Alta carga cognitiva,0.5610594476875482
+59,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.3102638664169815
+59,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.666540930579683
+59,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6385128964480953
+59,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6349759532302829
+59,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.583548316909762
+59,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.5918371155502469
+59,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.6698896902117409
+59,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.6760294778081367
+59,Setup2,5,Stroop Test,7,1,1,Alta carga cognitiva,0.6929569170928387
+59,Setup2,5,Stroop Test,8,1,1,Alta carga cognitiva,0.7064960336950113
+59,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.6446623880310334
+59,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.510985842235218
+59,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.5677143822623073
+59,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.646771415074805
+59,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.7105504216272742
+59,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.7456473055055255
+59,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.7204778243555395
+59,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.6174210233732934
+59,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.6334704269129139
+59,Setup2,8,IQ Test,7,1,1,Alta carga cognitiva,0.6224106080574907
+59,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.5081288650070529
+59,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.5298777873505983
+59,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.5523228140394331
+59,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.5730756748529416
+59,Setup2,8,IQ Test,12,1,1,Alta carga cognitiva,0.5989007204954315
+59,Setup2,8,IQ Test,13,1,1,Alta carga cognitiva,0.5453208540313003
+59,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.6190391999757224
+59,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.6430949679094685
+59,Setup2,8,IQ Test,16,1,1,Alta carga cognitiva,0.6471318402511294
+59,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.6410333497075217
+59,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.6487924049934415
+60,Setup2,1,Baseline,1,0,0,Baixa carga cognitiva,0.3092558192245135
+60,Setup2,1,Baseline,2,0,0,Baixa carga cognitiva,0.494900776220102
+60,Setup2,10,Neutral,0,0,0,Baixa carga cognitiva,0.41902643571448606
+60,Setup2,12,Neutral,0,0,0,Baixa carga cognitiva,0.29841263252857536
+60,Setup2,14,Neutral,0,0,0,Baixa carga cognitiva,0.2791881175226752
+60,Setup2,16,Neutral,0,0,0,Baixa carga cognitiva,0.231280573375547
+60,Setup2,18,Neutral,0,0,0,Baixa carga cognitiva,0.1978768003973012
+60,Setup2,2,Math Test,0,1,1,Alta carga cognitiva,0.5797224698972063
+60,Setup2,2,Math Test,1,1,1,Alta carga cognitiva,0.6748619038052468
+60,Setup2,2,Math Test,2,1,1,Alta carga cognitiva,0.6464603805529311
+60,Setup2,2,Math Test,3,1,1,Alta carga cognitiva,0.6014308035845038
+60,Setup2,2,Math Test,4,1,1,Alta carga cognitiva,0.5674635490995237
+60,Setup2,2,Math Test,5,1,1,Alta carga cognitiva,0.6408113755454055
+60,Setup2,2,Math Test,6,1,1,Alta carga cognitiva,0.6250223116040728
+60,Setup2,2,Math Test,7,1,1,Alta carga cognitiva,0.6254981625385373
+60,Setup2,2,Math Test,8,1,1,Alta carga cognitiva,0.671586455689395
+60,Setup2,2,Math Test,9,1,1,Alta carga cognitiva,0.6650536650977547
+60,Setup2,23,Neutral,0,0,0,Baixa carga cognitiva,0.3735671536447612
+60,Setup2,28,Neutral,0,0,0,Baixa carga cognitiva,0.43941005171469516
+60,Setup2,33,Neutral,0,0,0,Baixa carga cognitiva,0.24935972474296833
+60,Setup2,5,Stroop Test,0,1,1,Alta carga cognitiva,0.693693710746804
+60,Setup2,5,Stroop Test,1,1,1,Alta carga cognitiva,0.6848263853848241
+60,Setup2,5,Stroop Test,2,1,1,Alta carga cognitiva,0.6871090994627582
+60,Setup2,5,Stroop Test,3,1,1,Alta carga cognitiva,0.6386513910839358
+60,Setup2,5,Stroop Test,4,1,1,Alta carga cognitiva,0.6124224758852505
+60,Setup2,5,Stroop Test,5,1,1,Alta carga cognitiva,0.6678238259805512
+60,Setup2,5,Stroop Test,6,1,1,Alta carga cognitiva,0.6846412603852844
+60,Setup2,5,Stroop Test,7,1,0,Baixa carga cognitiva,0.4114470596975896
+60,Setup2,5,Stroop Test,8,1,0,Baixa carga cognitiva,0.37370354027899283
+60,Setup2,5,Stroop Test,9,1,1,Alta carga cognitiva,0.7317427239366108
+60,Setup2,5,Stroop Test,10,1,1,Alta carga cognitiva,0.6722040550031707
+60,Setup2,7,Neutral,0,0,0,Baixa carga cognitiva,0.3841660487493813
+60,Setup2,8,IQ Test,0,1,1,Alta carga cognitiva,0.60325739652203
+60,Setup2,8,IQ Test,1,1,1,Alta carga cognitiva,0.7138627974494303
+60,Setup2,8,IQ Test,2,1,1,Alta carga cognitiva,0.7463089097288674
+60,Setup2,8,IQ Test,3,1,1,Alta carga cognitiva,0.729189819949237
+60,Setup2,8,IQ Test,4,1,1,Alta carga cognitiva,0.7044065834471823
+60,Setup2,8,IQ Test,5,1,1,Alta carga cognitiva,0.6696301572639389
+60,Setup2,8,IQ Test,6,1,1,Alta carga cognitiva,0.6008397690722439
+60,Setup2,8,IQ Test,7,1,0,Baixa carga cognitiva,0.43712721802682497
+60,Setup2,8,IQ Test,8,1,1,Alta carga cognitiva,0.5404483689149224
+60,Setup2,8,IQ Test,9,1,1,Alta carga cognitiva,0.6898301114746146
+60,Setup2,8,IQ Test,10,1,1,Alta carga cognitiva,0.6419373381013161
+60,Setup2,8,IQ Test,11,1,1,Alta carga cognitiva,0.5186649744263987
+60,Setup2,8,IQ Test,14,1,1,Alta carga cognitiva,0.5933101271527803
+60,Setup2,8,IQ Test,15,1,1,Alta carga cognitiva,0.6137750541616717
+60,Setup2,8,IQ Test,16,1,0,Baixa carga cognitiva,0.4940952354159431
+60,Setup2,8,IQ Test,17,1,1,Alta carga cognitiva,0.6456762082811498
+60,Setup2,8,IQ Test,18,1,1,Alta carga cognitiva,0.5478394624697825
