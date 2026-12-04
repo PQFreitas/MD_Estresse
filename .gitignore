@@ -1,5 +1,7 @@
-# Data
-/data/
+# Data (mantem data/processed/ e data/interim/blocks_metadata.csv liberados;
+# ignora apenas os dados brutos e blocos intermediarios pesados)
+/data/raw/
+/data/interim/blocks/
 
 # Mac OS-specific storage files
 .DS_Store

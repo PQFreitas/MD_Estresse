@@ -1,0 +1,57 @@
+{
+  "clas_root": "/home/hugo/Desktop/Pastas/Faculdade/Mineração de dados/MD_Estresse/data/raw/CLAS_Database/CLAS",
+  "participant_dirs_found": 60,
+  "non_standard_entries_ignored": [
+    "Part25 - Copy",
+    "Sample.zip"
+  ],
+  "participants_with_block_details": 59,
+  "participants_missing_block_details": [
+    4
+  ],
+  "setup1_participants": 10,
+  "setup2_participants": 49,
+  "total_blocks_all_types": 2183,
+  "total_target_blocks": 826,
+  "excluded_non_target_blocks": 1357,
+  "target_blocks_quality3_excluded": 58,
+  "target_blocks_valid_after_quality": 768,
+  "valid_low_load_blocks": 601,
+  "valid_high_load_blocks": 167,
+  "participants_with_both_classes_after_quality": 59,
+  "block_type_counts": {
+    "Video clip": 944,
+    "Neutral": 590,
+    "Pictures": 236,
+    "Baseline": 59,
+    "Math Test": 59,
+    "Math Test Response": 59,
+    "Stroop Test": 59,
+    "Stroop Test Response": 59,
+    "IQ Test": 59,
+    "IQ Test Response": 59
+  },
+  "quality_distribution_target_blocks": {
+    "ecg": {
+      "1": 561,
+      "2": 250,
+      "3": 15
+    },
+    "eda": {
+      "1": 654,
+      "2": 129,
+      "3": 43
+    },
+    "ppg": {
+      "1": 731,
+      "2": 95
+    }
+  },
+  "continuous_parser_check": {
+    "sample_participant": 1,
+    "full_ecg_numeric_rows": 557322,
+    "full_ecg_event_markers": 355,
+    "full_gsr_ppg_numeric_rows": 557298,
+    "full_gsr_ppg_event_markers": 355
+  }
+}

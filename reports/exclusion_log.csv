@@ -1,0 +1,597 @@
+stage,participant_id,setup,block_id,block_type,label,window_idx,reason
+block_preprocessing,11,Setup1,10,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,11,Setup1,15,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,11,Setup1,20,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,11,Setup1,25,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,11,Setup1,30,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,11,Setup1,32,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,11,Setup1,34,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,11,Setup1,36,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,11,Setup1,4,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,11,Setup1,5,Stroop Test,1,-1,excluded_quality:eda_q3
+block_preprocessing,11,Setup1,7,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,11,Setup1,8,IQ Test,1,-1,excluded_quality:eda_q3
+block_preprocessing,13,Setup2,10,Neutral,0,-1,excluded_quality:ecg_q3
+block_preprocessing,13,Setup2,12,Neutral,0,-1,excluded_quality:ecg_q3
+block_preprocessing,13,Setup2,14,Neutral,0,-1,excluded_quality:ecg_q3
+block_preprocessing,13,Setup2,16,Neutral,0,-1,excluded_quality:ecg_q3
+block_preprocessing,13,Setup2,18,Neutral,0,-1,excluded_quality:ecg_q3
+block_preprocessing,13,Setup2,23,Neutral,0,-1,excluded_quality:ecg_q3
+block_preprocessing,13,Setup2,28,Neutral,0,-1,excluded_quality:ecg_q3
+block_preprocessing,13,Setup2,33,Neutral,0,-1,excluded_quality:ecg_q3
+block_preprocessing,13,Setup2,4,Neutral,0,-1,excluded_quality:ecg_q3
+block_preprocessing,13,Setup2,5,Stroop Test,1,-1,excluded_quality:ecg_q3
+block_preprocessing,13,Setup2,7,Neutral,0,-1,excluded_quality:ecg_q3
+block_preprocessing,13,Setup2,8,IQ Test,1,-1,excluded_quality:ecg_q3
+block_preprocessing,22,Setup2,12,Neutral,0,-1,excluded_quality:ecg_q3
+block_preprocessing,22,Setup2,14,Neutral,0,-1,excluded_quality:ecg_q3
+block_preprocessing,22,Setup2,16,Neutral,0,-1,excluded_quality:ecg_q3
+block_preprocessing,36,Setup2,1,Baseline,0,-1,excluded_quality:eda_q3
+block_preprocessing,36,Setup2,16,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,37,Setup2,18,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,37,Setup2,8,IQ Test,1,-1,excluded_quality:eda_q3
+block_preprocessing,38,Setup2,2,Math Test,1,-1,excluded_quality:eda_q3
+block_preprocessing,41,Setup2,12,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,41,Setup2,2,Math Test,1,-1,excluded_quality:eda_q3
+block_preprocessing,41,Setup2,4,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,41,Setup2,5,Stroop Test,1,-1,excluded_quality:eda_q3
+block_preprocessing,41,Setup2,7,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,42,Setup2,28,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,44,Setup2,10,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,44,Setup2,12,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,44,Setup2,14,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,44,Setup2,16,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,44,Setup2,18,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,44,Setup2,23,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,44,Setup2,7,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,44,Setup2,8,IQ Test,1,-1,excluded_quality:eda_q3
+block_preprocessing,45,Setup2,33,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,46,Setup2,10,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,46,Setup2,18,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,46,Setup2,23,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,46,Setup2,28,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,46,Setup2,33,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,55,Setup2,5,Stroop Test,1,-1,excluded_quality:eda_q3
+block_preprocessing,55,Setup2,7,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,56,Setup2,33,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,58,Setup2,10,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,58,Setup2,12,Neutral,0,-1,excluded_quality:eda_q3
+block_preprocessing,58,Setup2,14,Neutral,0,-1,excluded_quality:eda_q3
+window_segmentation,1,Setup1,30,Neutral,0,-1,block_shorter_than_min_window
+window_segmentation,1,Setup1,32,Neutral,0,-1,block_shorter_than_min_window
+window_segmentation,1,Setup1,34,Neutral,0,-1,block_shorter_than_min_window
+window_quality,1,Setup1,36,Neutral,0,0,window_long_gap
+window_segmentation,5,Setup1,30,Neutral,0,-1,block_shorter_than_min_window
+window_quality,5,Setup1,32,Neutral,0,0,window_long_gap
+window_segmentation,5,Setup1,34,Neutral,0,-1,block_shorter_than_min_window
+window_quality,5,Setup1,36,Neutral,0,0,window_long_gap
+window_segmentation,6,Setup1,30,Neutral,0,-1,block_shorter_than_min_window
+window_segmentation,6,Setup1,32,Neutral,0,-1,block_shorter_than_min_window
+window_segmentation,6,Setup1,34,Neutral,0,-1,block_shorter_than_min_window
+window_segmentation,6,Setup1,36,Neutral,0,-1,block_shorter_than_min_window
+window_segmentation,7,Setup1,30,Neutral,0,-1,block_shorter_than_min_window
+window_segmentation,7,Setup1,32,Neutral,0,-1,block_shorter_than_min_window
+window_quality,7,Setup1,34,Neutral,0,0,window_long_gap
+window_quality,7,Setup1,36,Neutral,0,0,window_long_gap
+window_segmentation,9,Setup1,30,Neutral,0,-1,block_shorter_than_min_window
+window_quality,9,Setup1,32,Neutral,0,0,window_long_gap
+window_quality,9,Setup1,34,Neutral,0,0,window_long_gap
+window_segmentation,9,Setup1,36,Neutral,0,-1,block_shorter_than_min_window
+window_segmentation,10,Setup1,30,Neutral,0,-1,block_shorter_than_min_window
+window_segmentation,10,Setup1,32,Neutral,0,-1,block_shorter_than_min_window
+window_quality,10,Setup1,34,Neutral,0,0,window_long_gap
+window_quality,10,Setup1,36,Neutral,0,0,window_long_gap
+window_quality,11,Setup1,2,Math Test,1,7,window_eda_invalid_frac
+window_quality,11,Setup1,2,Math Test,1,8,window_eda_invalid_frac
+window_quality,11,Setup1,2,Math Test,1,9,window_eda_invalid_frac
+window_quality,13,Setup2,2,Math Test,1,3,window_insufficient_ecg_beats
+window_quality,13,Setup2,2,Math Test,1,4,window_insufficient_ecg_beats
+window_quality,13,Setup2,2,Math Test,1,5,window_ecg_invalid_frac
+window_quality,13,Setup2,2,Math Test,1,6,window_ecg_invalid_frac
+window_quality,13,Setup2,2,Math Test,1,7,window_ecg_invalid_frac
+window_quality,13,Setup2,2,Math Test,1,8,window_ecg_invalid_frac
+window_quality,13,Setup2,2,Math Test,1,9,window_ecg_invalid_frac
+window_quality,16,Setup2,1,Baseline,0,0,window_insufficient_ecg_beats
+window_quality,16,Setup2,1,Baseline,0,2,window_insufficient_ecg_beats
+window_quality,16,Setup2,10,Neutral,0,0,window_insufficient_ecg_beats
+window_quality,16,Setup2,12,Neutral,0,0,window_insufficient_ecg_beats
+window_quality,16,Setup2,14,Neutral,0,0,window_insufficient_ecg_beats
+window_quality,16,Setup2,16,Neutral,0,0,window_insufficient_ecg_beats
+window_quality,16,Setup2,18,Neutral,0,0,window_insufficient_ecg_beats
+window_quality,16,Setup2,2,Math Test,1,0,window_insufficient_ecg_beats
+window_quality,16,Setup2,2,Math Test,1,1,window_insufficient_ecg_beats
+window_quality,16,Setup2,2,Math Test,1,2,window_insufficient_ecg_beats
+window_quality,16,Setup2,2,Math Test,1,3,window_insufficient_ecg_beats
+window_quality,16,Setup2,2,Math Test,1,4,window_insufficient_ecg_beats
+window_quality,16,Setup2,2,Math Test,1,5,window_insufficient_ecg_beats
+window_quality,16,Setup2,2,Math Test,1,6,window_insufficient_ecg_beats
+window_quality,16,Setup2,2,Math Test,1,7,window_insufficient_ecg_beats
+window_quality,16,Setup2,2,Math Test,1,8,window_insufficient_ecg_beats
+window_quality,16,Setup2,2,Math Test,1,9,window_insufficient_ecg_beats
+window_quality,16,Setup2,23,Neutral,0,0,window_insufficient_ecg_beats
+window_quality,16,Setup2,28,Neutral,0,0,window_insufficient_ecg_beats
+window_quality,16,Setup2,33,Neutral,0,0,window_insufficient_ecg_beats
+window_quality,16,Setup2,4,Neutral,0,0,window_insufficient_ecg_beats
+window_quality,16,Setup2,5,Stroop Test,1,0,window_insufficient_ecg_beats
+window_quality,16,Setup2,5,Stroop Test,1,1,window_insufficient_ecg_beats
+window_quality,16,Setup2,5,Stroop Test,1,2,window_insufficient_ecg_beats
+window_quality,16,Setup2,5,Stroop Test,1,3,window_insufficient_ecg_beats
+window_quality,16,Setup2,5,Stroop Test,1,4,window_insufficient_ecg_beats
+window_quality,16,Setup2,5,Stroop Test,1,5,window_insufficient_ecg_beats
+window_quality,16,Setup2,5,Stroop Test,1,6,window_insufficient_ecg_beats
+window_quality,16,Setup2,5,Stroop Test,1,7,window_insufficient_ecg_beats
+window_quality,16,Setup2,5,Stroop Test,1,8,window_insufficient_ecg_beats
+window_quality,16,Setup2,5,Stroop Test,1,9,window_insufficient_ecg_beats
+window_quality,16,Setup2,5,Stroop Test,1,10,window_insufficient_ecg_beats
+window_quality,16,Setup2,7,Neutral,0,0,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,0,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,1,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,2,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,3,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,4,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,5,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,6,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,7,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,8,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,9,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,10,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,11,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,12,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,13,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,14,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,15,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,16,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,17,window_insufficient_ecg_beats
+window_quality,16,Setup2,8,IQ Test,1,18,window_insufficient_ecg_beats
+window_quality,19,Setup2,1,Baseline,0,0,window_insufficient_ecg_beats
+window_quality,20,Setup2,1,Baseline,0,0,window_insufficient_ecg_beats
+window_quality,20,Setup2,1,Baseline,0,1,window_insufficient_ecg_beats
+window_quality,21,Setup2,1,Baseline,0,0,window_insufficient_ecg_beats
+window_quality,21,Setup2,1,Baseline,0,1,window_insufficient_ecg_beats
+window_quality,22,Setup2,10,Neutral,0,0,window_ecg_invalid_frac
+window_quality,22,Setup2,8,IQ Test,1,8,window_insufficient_ecg_beats
+window_quality,22,Setup2,8,IQ Test,1,15,window_ecg_invalid_frac
+window_quality,22,Setup2,8,IQ Test,1,16,window_ecg_invalid_frac
+window_quality,22,Setup2,8,IQ Test,1,17,window_ecg_invalid_frac
+window_quality,22,Setup2,8,IQ Test,1,18,window_ecg_invalid_frac
+window_quality,23,Setup2,14,Neutral,0,0,window_long_gap
+window_quality,25,Setup2,1,Baseline,0,0,window_insufficient_ecg_beats
+window_quality,27,Setup2,2,Math Test,1,0,window_insufficient_ecg_beats
+window_quality,27,Setup2,2,Math Test,1,1,window_insufficient_ecg_beats
+window_quality,27,Setup2,2,Math Test,1,2,window_insufficient_ecg_beats
+window_quality,27,Setup2,2,Math Test,1,3,window_insufficient_ecg_beats
+window_quality,27,Setup2,2,Math Test,1,4,window_insufficient_ecg_beats
+window_quality,27,Setup2,2,Math Test,1,5,window_insufficient_ecg_beats
+window_quality,27,Setup2,2,Math Test,1,6,window_insufficient_ecg_beats
+window_quality,27,Setup2,2,Math Test,1,7,window_insufficient_ecg_beats
+window_quality,27,Setup2,2,Math Test,1,8,window_insufficient_ecg_beats
+window_quality,27,Setup2,2,Math Test,1,9,window_insufficient_ecg_beats
+window_quality,27,Setup2,5,Stroop Test,1,0,window_insufficient_ecg_beats
+window_quality,27,Setup2,5,Stroop Test,1,1,window_insufficient_ecg_beats
+window_quality,27,Setup2,5,Stroop Test,1,2,window_insufficient_ecg_beats
+window_quality,27,Setup2,5,Stroop Test,1,3,window_insufficient_ecg_beats
+window_quality,27,Setup2,5,Stroop Test,1,4,window_insufficient_ecg_beats
+window_quality,27,Setup2,5,Stroop Test,1,8,window_insufficient_ecg_beats
+window_quality,27,Setup2,8,IQ Test,1,13,window_insufficient_ecg_beats
+window_quality,29,Setup2,1,Baseline,0,0,window_insufficient_ecg_beats
+window_quality,30,Setup2,1,Baseline,0,0,window_insufficient_ecg_beats
+window_quality,36,Setup2,2,Math Test,1,0,window_long_gap
+window_quality,37,Setup2,10,Neutral,0,0,window_eda_invalid_frac
+window_quality,38,Setup2,1,Baseline,0,0,window_insufficient_ecg_beats
+window_quality,41,Setup2,1,Baseline,0,0,window_ecg_invalid_frac
+window_quality,41,Setup2,1,Baseline,0,1,window_ecg_invalid_frac
+window_quality,41,Setup2,10,Neutral,0,0,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,0,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,1,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,2,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,3,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,4,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,5,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,6,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,7,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,8,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,9,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,10,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,11,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,12,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,13,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,14,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,15,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,16,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,17,window_eda_invalid_frac
+window_quality,41,Setup2,8,IQ Test,1,18,window_eda_invalid_frac
+window_quality,44,Setup2,1,Baseline,0,2,window_insufficient_ecg_beats
+window_quality,44,Setup2,33,Neutral,0,0,window_eda_invalid_frac
+window_quality,44,Setup2,4,Neutral,0,0,window_eda_invalid_frac
+window_quality,44,Setup2,5,Stroop Test,1,0,window_eda_invalid_frac
+window_quality,44,Setup2,5,Stroop Test,1,1,window_eda_invalid_frac
+window_quality,44,Setup2,5,Stroop Test,1,2,window_eda_invalid_frac
+window_quality,44,Setup2,5,Stroop Test,1,3,window_eda_invalid_frac
+window_quality,44,Setup2,5,Stroop Test,1,4,window_eda_invalid_frac
+window_quality,44,Setup2,5,Stroop Test,1,5,window_eda_invalid_frac
+window_quality,44,Setup2,5,Stroop Test,1,6,window_eda_invalid_frac
+window_quality,44,Setup2,5,Stroop Test,1,7,window_eda_invalid_frac
+window_quality,44,Setup2,5,Stroop Test,1,8,window_eda_invalid_frac
+window_quality,44,Setup2,5,Stroop Test,1,9,window_eda_invalid_frac
+window_quality,44,Setup2,5,Stroop Test,1,10,window_eda_invalid_frac
+window_quality,46,Setup2,12,Neutral,0,0,window_eda_invalid_frac
+window_quality,46,Setup2,12,Neutral,0,1,window_eda_invalid_frac
+window_quality,46,Setup2,14,Neutral,0,0,window_eda_invalid_frac
+window_quality,46,Setup2,16,Neutral,0,0,window_eda_invalid_frac
+window_quality,46,Setup2,8,IQ Test,1,14,window_eda_invalid_frac
+window_quality,46,Setup2,8,IQ Test,1,15,window_eda_invalid_frac
+window_quality,46,Setup2,8,IQ Test,1,16,window_eda_invalid_frac
+window_quality,46,Setup2,8,IQ Test,1,17,window_eda_invalid_frac
+window_quality,46,Setup2,8,IQ Test,1,18,window_eda_invalid_frac
+window_quality,50,Setup2,8,IQ Test,1,0,window_insufficient_ecg_beats
+window_quality,52,Setup2,1,Baseline,0,0,window_insufficient_ecg_beats
+window_quality,55,Setup2,8,IQ Test,1,2,window_insufficient_ecg_beats
+window_motion_artifact,1,Setup1,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,1,Setup1,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,1,Setup1,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,1,Setup1,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,1,Setup1,8,IQ Test,1,12,accel_dyn_std>13.93
+window_motion_artifact,1,Setup1,8,IQ Test,1,13,accel_dyn_std>13.93
+window_motion_artifact,1,Setup1,8,IQ Test,1,14,accel_dyn_std>13.93
+window_motion_artifact,1,Setup1,8,IQ Test,1,15,accel_dyn_std>13.93
+window_motion_artifact,2,Setup1,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,2,Setup1,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,2,Setup1,15,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,2,Setup1,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,2,Setup1,5,Stroop Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,2,Setup1,5,Stroop Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,2,Setup1,5,Stroop Test,1,2,accel_dyn_std>13.93
+window_motion_artifact,2,Setup1,5,Stroop Test,1,4,accel_dyn_std>13.93
+window_motion_artifact,2,Setup1,5,Stroop Test,1,5,accel_dyn_std>13.93
+window_motion_artifact,2,Setup1,5,Stroop Test,1,6,accel_dyn_std>13.93
+window_motion_artifact,2,Setup1,5,Stroop Test,1,7,accel_dyn_std>13.93
+window_motion_artifact,2,Setup1,5,Stroop Test,1,8,accel_dyn_std>13.93
+window_motion_artifact,2,Setup1,5,Stroop Test,1,9,accel_dyn_std>13.93
+window_motion_artifact,2,Setup1,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,3,Setup1,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,3,Setup1,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,3,Setup1,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,3,Setup1,2,Math Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,3,Setup1,2,Math Test,1,2,accel_dyn_std>13.93
+window_motion_artifact,5,Setup1,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,5,Setup1,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,5,Setup1,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,5,Setup1,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,7,Setup1,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,7,Setup1,2,Math Test,1,3,accel_dyn_std>13.93
+window_motion_artifact,8,Setup1,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,8,Setup1,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,8,Setup1,36,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,8,Setup1,8,IQ Test,1,17,accel_dyn_std>13.93
+window_motion_artifact,9,Setup1,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,9,Setup1,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,9,Setup1,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,9,Setup1,2,Math Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,9,Setup1,2,Math Test,1,2,accel_dyn_std>13.93
+window_motion_artifact,9,Setup1,2,Math Test,1,3,accel_dyn_std>13.93
+window_motion_artifact,9,Setup1,2,Math Test,1,4,accel_dyn_std>13.93
+window_motion_artifact,9,Setup1,2,Math Test,1,5,accel_dyn_std>13.93
+window_motion_artifact,9,Setup1,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,10,Setup1,15,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,10,Setup1,20,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,10,Setup1,25,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,12,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,12,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,12,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,14,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,14,Setup2,12,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,15,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,15,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,15,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,15,Setup2,5,Stroop Test,1,5,accel_dyn_std>13.93
+window_motion_artifact,15,Setup2,5,Stroop Test,1,6,accel_dyn_std>13.93
+window_motion_artifact,16,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,17,Setup2,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,17,Setup2,8,IQ Test,1,3,accel_dyn_std>13.93
+window_motion_artifact,17,Setup2,8,IQ Test,1,4,accel_dyn_std>13.93
+window_motion_artifact,17,Setup2,8,IQ Test,1,7,accel_dyn_std>13.93
+window_motion_artifact,17,Setup2,8,IQ Test,1,8,accel_dyn_std>13.93
+window_motion_artifact,18,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,18,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,18,Setup2,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,18,Setup2,16,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,18,Setup2,28,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,18,Setup2,33,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,18,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,18,Setup2,5,Stroop Test,1,5,accel_dyn_std>13.93
+window_motion_artifact,18,Setup2,8,IQ Test,1,9,accel_dyn_std>13.93
+window_motion_artifact,18,Setup2,8,IQ Test,1,10,accel_dyn_std>13.93
+window_motion_artifact,18,Setup2,8,IQ Test,1,11,accel_dyn_std>13.93
+window_motion_artifact,18,Setup2,8,IQ Test,1,12,accel_dyn_std>13.93
+window_motion_artifact,18,Setup2,8,IQ Test,1,17,accel_dyn_std>13.93
+window_motion_artifact,18,Setup2,8,IQ Test,1,18,accel_dyn_std>13.93
+window_motion_artifact,19,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,19,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,19,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,19,Setup2,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,20,Setup2,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,20,Setup2,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,21,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,21,Setup2,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,21,Setup2,8,IQ Test,1,9,accel_dyn_std>13.93
+window_motion_artifact,21,Setup2,8,IQ Test,1,10,accel_dyn_std>13.93
+window_motion_artifact,21,Setup2,8,IQ Test,1,11,accel_dyn_std>13.93
+window_motion_artifact,21,Setup2,8,IQ Test,1,12,accel_dyn_std>13.93
+window_motion_artifact,22,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,22,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,23,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,23,Setup2,2,Math Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,23,Setup2,2,Math Test,1,2,accel_dyn_std>13.93
+window_motion_artifact,24,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,24,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,24,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,24,Setup2,8,IQ Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,24,Setup2,8,IQ Test,1,2,accel_dyn_std>13.93
+window_motion_artifact,24,Setup2,8,IQ Test,1,3,accel_dyn_std>13.93
+window_motion_artifact,24,Setup2,8,IQ Test,1,4,accel_dyn_std>13.93
+window_motion_artifact,24,Setup2,8,IQ Test,1,9,accel_dyn_std>13.93
+window_motion_artifact,24,Setup2,8,IQ Test,1,10,accel_dyn_std>13.93
+window_motion_artifact,25,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,25,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,25,Setup2,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,14,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,16,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,18,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,2,Math Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,2,Math Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,2,Math Test,1,2,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,2,Math Test,1,3,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,2,Math Test,1,4,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,2,Math Test,1,5,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,2,Math Test,1,6,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,2,Math Test,1,8,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,2,Math Test,1,9,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,5,Stroop Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,5,Stroop Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,5,Stroop Test,1,2,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,5,Stroop Test,1,3,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,5,Stroop Test,1,4,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,5,Stroop Test,1,5,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,5,Stroop Test,1,6,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,5,Stroop Test,1,7,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,5,Stroop Test,1,8,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,5,Stroop Test,1,9,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,5,Stroop Test,1,10,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,8,IQ Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,8,IQ Test,1,12,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,8,IQ Test,1,13,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,8,IQ Test,1,16,accel_dyn_std>13.93
+window_motion_artifact,26,Setup2,8,IQ Test,1,17,accel_dyn_std>13.93
+window_motion_artifact,27,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,27,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,29,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,29,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,29,Setup2,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,29,Setup2,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,29,Setup2,8,IQ Test,1,8,accel_dyn_std>13.93
+window_motion_artifact,29,Setup2,8,IQ Test,1,9,accel_dyn_std>13.93
+window_motion_artifact,30,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,30,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,31,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,31,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,31,Setup2,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,31,Setup2,33,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,31,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,31,Setup2,5,Stroop Test,1,5,accel_dyn_std>13.93
+window_motion_artifact,31,Setup2,5,Stroop Test,1,6,accel_dyn_std>13.93
+window_motion_artifact,31,Setup2,5,Stroop Test,1,9,accel_dyn_std>13.93
+window_motion_artifact,31,Setup2,5,Stroop Test,1,10,accel_dyn_std>13.93
+window_motion_artifact,33,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,33,Setup2,23,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,33,Setup2,33,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,34,Setup2,12,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,34,Setup2,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,34,Setup2,8,IQ Test,1,11,accel_dyn_std>13.93
+window_motion_artifact,35,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,35,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,12,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,14,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,18,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,2,Math Test,1,2,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,2,Math Test,1,3,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,2,Math Test,1,5,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,2,Math Test,1,6,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,33,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,5,Stroop Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,5,Stroop Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,5,Stroop Test,1,2,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,5,Stroop Test,1,7,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,5,Stroop Test,1,8,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,5,Stroop Test,1,10,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,8,IQ Test,1,9,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,8,IQ Test,1,10,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,8,IQ Test,1,11,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,8,IQ Test,1,17,accel_dyn_std>13.93
+window_motion_artifact,36,Setup2,8,IQ Test,1,18,accel_dyn_std>13.93
+window_motion_artifact,37,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,37,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,37,Setup2,2,Math Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,37,Setup2,2,Math Test,1,3,accel_dyn_std>13.93
+window_motion_artifact,37,Setup2,2,Math Test,1,4,accel_dyn_std>13.93
+window_motion_artifact,37,Setup2,2,Math Test,1,5,accel_dyn_std>13.93
+window_motion_artifact,38,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,38,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,38,Setup2,12,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,38,Setup2,23,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,38,Setup2,33,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,38,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,38,Setup2,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,38,Setup2,8,IQ Test,1,9,accel_dyn_std>13.93
+window_motion_artifact,38,Setup2,8,IQ Test,1,10,accel_dyn_std>13.93
+window_motion_artifact,38,Setup2,8,IQ Test,1,11,accel_dyn_std>13.93
+window_motion_artifact,38,Setup2,8,IQ Test,1,12,accel_dyn_std>13.93
+window_motion_artifact,39,Setup2,12,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,39,Setup2,16,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,39,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,39,Setup2,5,Stroop Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,39,Setup2,5,Stroop Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,39,Setup2,5,Stroop Test,1,4,accel_dyn_std>13.93
+window_motion_artifact,39,Setup2,5,Stroop Test,1,5,accel_dyn_std>13.93
+window_motion_artifact,39,Setup2,5,Stroop Test,1,6,accel_dyn_std>13.93
+window_motion_artifact,39,Setup2,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,39,Setup2,8,IQ Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,39,Setup2,8,IQ Test,1,2,accel_dyn_std>13.93
+window_motion_artifact,39,Setup2,8,IQ Test,1,3,accel_dyn_std>13.93
+window_motion_artifact,39,Setup2,8,IQ Test,1,5,accel_dyn_std>13.93
+window_motion_artifact,39,Setup2,8,IQ Test,1,6,accel_dyn_std>13.93
+window_motion_artifact,40,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,40,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,40,Setup2,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,40,Setup2,12,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,40,Setup2,2,Math Test,1,7,accel_dyn_std>13.93
+window_motion_artifact,40,Setup2,2,Math Test,1,8,accel_dyn_std>13.93
+window_motion_artifact,40,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,40,Setup2,5,Stroop Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,40,Setup2,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,40,Setup2,8,IQ Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,42,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,42,Setup2,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,42,Setup2,8,IQ Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,42,Setup2,8,IQ Test,1,7,accel_dyn_std>13.93
+window_motion_artifact,42,Setup2,8,IQ Test,1,8,accel_dyn_std>13.93
+window_motion_artifact,43,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,44,Setup2,2,Math Test,1,7,accel_dyn_std>13.93
+window_motion_artifact,44,Setup2,2,Math Test,1,8,accel_dyn_std>13.93
+window_motion_artifact,45,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,45,Setup2,12,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,46,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,46,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,46,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,46,Setup2,2,Math Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,46,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,46,Setup2,5,Stroop Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,46,Setup2,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,46,Setup2,8,IQ Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,47,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,47,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,48,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,48,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,48,Setup2,8,IQ Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,48,Setup2,8,IQ Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,50,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,50,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,50,Setup2,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,50,Setup2,16,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,50,Setup2,5,Stroop Test,1,9,accel_dyn_std>13.93
+window_motion_artifact,50,Setup2,5,Stroop Test,1,10,accel_dyn_std>13.93
+window_motion_artifact,51,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,51,Setup2,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,51,Setup2,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,51,Setup2,8,IQ Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,51,Setup2,8,IQ Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,51,Setup2,8,IQ Test,1,2,accel_dyn_std>13.93
+window_motion_artifact,52,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,52,Setup2,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,52,Setup2,23,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,52,Setup2,8,IQ Test,1,14,accel_dyn_std>13.93
+window_motion_artifact,52,Setup2,8,IQ Test,1,15,accel_dyn_std>13.93
+window_motion_artifact,52,Setup2,8,IQ Test,1,17,accel_dyn_std>13.93
+window_motion_artifact,52,Setup2,8,IQ Test,1,18,accel_dyn_std>13.93
+window_motion_artifact,53,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,54,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,54,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,54,Setup2,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,54,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,54,Setup2,8,IQ Test,1,14,accel_dyn_std>13.93
+window_motion_artifact,54,Setup2,8,IQ Test,1,15,accel_dyn_std>13.93
+window_motion_artifact,55,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,55,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,55,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,55,Setup2,10,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,55,Setup2,12,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,55,Setup2,16,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,55,Setup2,2,Math Test,1,4,accel_dyn_std>13.93
+window_motion_artifact,55,Setup2,2,Math Test,1,5,accel_dyn_std>13.93
+window_motion_artifact,55,Setup2,23,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,55,Setup2,8,IQ Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,2,Math Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,2,Math Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,2,Math Test,1,4,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,2,Math Test,1,5,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,2,Math Test,1,6,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,2,Math Test,1,7,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,2,Math Test,1,8,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,5,Stroop Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,5,Stroop Test,1,2,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,8,IQ Test,1,0,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,8,IQ Test,1,1,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,8,IQ Test,1,2,accel_dyn_std>13.93
+window_motion_artifact,56,Setup2,8,IQ Test,1,3,accel_dyn_std>13.93
+window_motion_artifact,57,Setup2,16,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,57,Setup2,23,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,57,Setup2,28,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,57,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,57,Setup2,8,IQ Test,1,7,accel_dyn_std>13.93
+window_motion_artifact,57,Setup2,8,IQ Test,1,8,accel_dyn_std>13.93
+window_motion_artifact,57,Setup2,8,IQ Test,1,9,accel_dyn_std>13.93
+window_motion_artifact,57,Setup2,8,IQ Test,1,10,accel_dyn_std>13.93
+window_motion_artifact,57,Setup2,8,IQ Test,1,11,accel_dyn_std>13.93
+window_motion_artifact,57,Setup2,8,IQ Test,1,12,accel_dyn_std>13.93
+window_motion_artifact,57,Setup2,8,IQ Test,1,14,accel_dyn_std>13.93
+window_motion_artifact,57,Setup2,8,IQ Test,1,15,accel_dyn_std>13.93
+window_motion_artifact,58,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,58,Setup2,28,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,58,Setup2,33,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,59,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,59,Setup2,1,Baseline,0,1,accel_dyn_std>13.93
+window_motion_artifact,59,Setup2,1,Baseline,0,2,accel_dyn_std>13.93
+window_motion_artifact,59,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,59,Setup2,7,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,60,Setup2,1,Baseline,0,0,accel_dyn_std>13.93
+window_motion_artifact,60,Setup2,4,Neutral,0,0,accel_dyn_std>13.93
+window_motion_artifact,60,Setup2,8,IQ Test,1,12,accel_dyn_std>13.93
+window_motion_artifact,60,Setup2,8,IQ Test,1,13,accel_dyn_std>13.93
+participant_class_completeness,41,Setup2,1,Baseline,0,2,participant_missing_one_class
+participant_class_completeness,41,Setup2,14,Neutral,0,0,participant_missing_one_class
+participant_class_completeness,41,Setup2,16,Neutral,0,0,participant_missing_one_class
+participant_class_completeness,41,Setup2,18,Neutral,0,0,participant_missing_one_class
+participant_class_completeness,41,Setup2,23,Neutral,0,0,participant_missing_one_class
+participant_class_completeness,41,Setup2,28,Neutral,0,0,participant_missing_one_class
+participant_class_completeness,41,Setup2,33,Neutral,0,0,participant_missing_one_class
+participant_class_completeness,46,Setup2,2,Math Test,1,1,participant_missing_one_class
+participant_class_completeness,46,Setup2,2,Math Test,1,2,participant_missing_one_class
+participant_class_completeness,46,Setup2,2,Math Test,1,3,participant_missing_one_class
+participant_class_completeness,46,Setup2,2,Math Test,1,4,participant_missing_one_class
+participant_class_completeness,46,Setup2,2,Math Test,1,5,participant_missing_one_class
+participant_class_completeness,46,Setup2,2,Math Test,1,6,participant_missing_one_class
+participant_class_completeness,46,Setup2,2,Math Test,1,7,participant_missing_one_class
+participant_class_completeness,46,Setup2,2,Math Test,1,8,participant_missing_one_class
+participant_class_completeness,46,Setup2,2,Math Test,1,9,participant_missing_one_class
+participant_class_completeness,46,Setup2,5,Stroop Test,1,1,participant_missing_one_class
+participant_class_completeness,46,Setup2,5,Stroop Test,1,2,participant_missing_one_class
+participant_class_completeness,46,Setup2,5,Stroop Test,1,3,participant_missing_one_class
+participant_class_completeness,46,Setup2,5,Stroop Test,1,4,participant_missing_one_class
+participant_class_completeness,46,Setup2,5,Stroop Test,1,5,participant_missing_one_class
+participant_class_completeness,46,Setup2,5,Stroop Test,1,6,participant_missing_one_class
+participant_class_completeness,46,Setup2,5,Stroop Test,1,7,participant_missing_one_class
+participant_class_completeness,46,Setup2,5,Stroop Test,1,8,participant_missing_one_class
+participant_class_completeness,46,Setup2,5,Stroop Test,1,9,participant_missing_one_class
+participant_class_completeness,46,Setup2,5,Stroop Test,1,10,participant_missing_one_class
+participant_class_completeness,46,Setup2,8,IQ Test,1,1,participant_missing_one_class
+participant_class_completeness,46,Setup2,8,IQ Test,1,2,participant_missing_one_class
+participant_class_completeness,46,Setup2,8,IQ Test,1,3,participant_missing_one_class
+participant_class_completeness,46,Setup2,8,IQ Test,1,4,participant_missing_one_class
+participant_class_completeness,46,Setup2,8,IQ Test,1,5,participant_missing_one_class
+participant_class_completeness,46,Setup2,8,IQ Test,1,6,participant_missing_one_class
+participant_class_completeness,46,Setup2,8,IQ Test,1,7,participant_missing_one_class
+participant_class_completeness,46,Setup2,8,IQ Test,1,8,participant_missing_one_class
+participant_class_completeness,46,Setup2,8,IQ Test,1,9,participant_missing_one_class
+participant_class_completeness,46,Setup2,8,IQ Test,1,10,participant_missing_one_class
+participant_class_completeness,46,Setup2,8,IQ Test,1,11,participant_missing_one_class
+participant_class_completeness,46,Setup2,8,IQ Test,1,12,participant_missing_one_class
+participant_class_completeness,46,Setup2,8,IQ Test,1,13,participant_missing_one_class

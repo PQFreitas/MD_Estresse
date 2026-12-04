@@ -4,46 +4,55 @@ build-backend = "flit_core.buildapi"
 
 [project]
 name = "module_MDestresse"
-version = "0.0.1"
-description = "Estudo de m\u00e9todos de classifica\u00e7\u00e3o do dataset CLAS"
+version = "0.1.0"
+description = "Estudo comparativo de algoritmos de aprendizado supervisionado para identificacao de carga cognitiva na base CLAS"
 authors = [
-  { name = "PQFreitas" },
+  { name = "Alexandre Pinto de Souza Ferreira" },
+  { name = "Gianluca Motta Lopo" },
+  { name = "Hugo Mamona Marques de Andrade" },
+  { name = "Luccas Pereira de Pino" },
+  { name = "Pedro Quadros de Freitas" },
 ]
 
 readme = "README.md"
 classifiers = [
     "Programming Language :: Python :: 3",
-    
 ]
 dependencies = [
     "ipython",
+    "joblib",
     "jupyterlab",
     "loguru",
     "matplotlib",
     "mkdocs",
     "notebook",
     "numpy",
+    "openpyxl",
     "pandas",
     "pip",
+    "pyarrow",
     "pytest",
     "python-dotenv",
     "ruff",
     "scikit-learn",
+    "scipy",
+    "seaborn",
     "tqdm",
     "typer",
+    "xgboost",
 ]
-requires-python = "~=3.10.0"
+requires-python = ">=3.10"
 
 
 [tool.ruff]
 line-length = 99
-src = ["module_MDestresse"]
-include = ["pyproject.toml", "module_MDestresse/**/*.py"]
+src = ["module_MDestresse", "tests"]
+include = ["pyproject.toml", "module_MDestresse/**/*.py", "tests/**/*.py"]
 
 [tool.ruff.lint]
 extend-select = ["I"]  # Add import sorting
+ignore = ["N999", "B008"]  # Pacote existente module_MDestresse e idioma padrao typer.Option
 
 [tool.ruff.lint.isort]
 known-first-party = ["module_MDestresse"]
 force-sort-within-sections = true
-
